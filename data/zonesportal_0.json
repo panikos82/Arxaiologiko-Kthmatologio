@@ -1,0 +1,232 @@
+{
+  "displayFieldName": "NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "ID": "ID",
+    "OPSCODE": "OPSCODE",
+    "NAME": "NAME",
+    "REGION_UNIT": "REGION_UNIT",
+    "OTA": "OTA",
+    "FOREAS": "FOREAS",
+    "OBJECTID_1": "OBJECTID_1",
+    "GLOBALID": "GLOBALID",
+    "PREHISTORY_CLASSIC_ROMAN": "PREHISTORY_CLASSIC_ROMAN",
+    "BYZANTINE_METABYZANTINE": "BYZANTINE_METABYZANTINE",
+    "NEW_AGE": "NEW_AGE"
+  },
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "OPSCODE",
+      "type": "esriFieldTypeString",
+      "alias": "OPSCODE",
+      "length": 255
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 1000
+    },
+    {
+      "name": "REGION_UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_UNIT",
+      "length": 200
+    },
+    {
+      "name": "OTA",
+      "type": "esriFieldTypeString",
+      "alias": "OTA",
+      "length": 200
+    },
+    {
+      "name": "FOREAS",
+      "type": "esriFieldTypeString",
+      "alias": "FOREAS",
+      "length": 4000
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeDouble",
+      "alias": "OBJECTID_1"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "esriFieldTypeString",
+      "alias": "GLOBALID",
+      "length": 38
+    },
+    {
+      "name": "PREHISTORY_CLASSIC_ROMAN",
+      "type": "esriFieldTypeDouble",
+      "alias": "PREHISTORY_CLASSIC_ROMAN"
+    },
+    {
+      "name": "BYZANTINE_METABYZANTINE",
+      "type": "esriFieldTypeDouble",
+      "alias": "BYZANTINE_METABYZANTINE"
+    },
+    {
+      "name": "NEW_AGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "NEW_AGE"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "ID": 33164,
+        "OPSCODE": "ZONMBFAZL01",
+        "NAME": "Νήσος Πάτμος, Ζώνη Α4",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΠΑΤΜΟΥ",
+        "FOREAS": "ΕΦΑ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A10A8815-D78D-4940-A7B2-527CFE31105E}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2955194.82,
+        "y": 4482919.06
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "ID": 28569,
+        "OPSCODE": "ZOND0FV3D01",
+        "NAME": "Αμυγδαλοκεφάλι Ακρωτηρίου Χανίων, Ζώνη Α ",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΧΑΝΙΩΝ",
+        "FOREAS": "ΕΦΑ Χανίων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D5F4148F-138D-49E2-93E1-1DF6B3AF0AA8}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2686079.59,
+        "y": 4232960.23
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "ID": 33039,
+        "OPSCODE": "ZONQH8K7I01",
+        "NAME": "Νησίδα Οικονόμου Πάρου, Ζώνη Α",
+        "REGION_UNIT": "ΠΑΡΟΥ",
+        "OTA": "ΠΑΡΟΥ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{82F72C78-F599-42A2-B05D-B50902A71EA1}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2812381.88,
+        "y": 4457342.62
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "ID": 34583,
+        "OPSCODE": "ZONRIADK001",
+        "NAME": "Λόφος Υψηλή  Άνδρου, Ζώνη Α",
+        "REGION_UNIT": "ΑΝΔΡΟΥ",
+        "OTA": "ΑΝΔΡΟΥ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D3270361-5932-4FF9-B937-7D66E67E0E2C}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2760131.99,
+        "y": 4557148.03
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 5,
+        "ID": 33902,
+        "OPSCODE": "ZONAPXPDO01",
+        "NAME": "Φρούριο Χλεμούτσι, Κάστρο Κυλλήνης, Ηλεία, Ζώνη Δ",
+        "REGION_UNIT": "ΗΛΕΙΑΣ",
+        "OTA": "ΑΝΔΡΑΒΙΔΑΣ-ΚΥΛΛΗΝΗΣ",
+        "FOREAS": "ΕΦΑ Ηλείας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3EB6C73B-A29C-41E9-BF13-2BC6C76AF7E3}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2352942.08,
+        "y": 4563862.25
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 6,
+        "ID": 33165,
+        "OPSCODE": "ZON0LDK9N01",
+        "NAME": "Νήσος Πάτμος, Ζώνη Α5",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΠΑΤΜΟΥ",
+        "FOREAS": "ΕΦΑ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D82E50DF-F14D-49E6-B979-B2D04B0F8EDC}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2954441.98,
+        "y": 4481101.89
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 7,
+        "ID": 28475,
+        "OPSCODE": "ZONUMYNAP01",
+        "NAME": "Ευρύτερη περιοχή Καλού Χωριού Μιραμπέλλου, Ζώνη Α ΠΔ",
+        "REGION_UNIT": "ΛΑΣΙΘΙΟΥ",
+        "OTA": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ",
+        "FOREAS": "ΕΦΑ Λασιθίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D28E26D1-1E48-437F-9A4D-152D639470A9}",
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "x": 2867929.11,
+        "y": 4181530.35
+      }
+    }
+  ]
+}

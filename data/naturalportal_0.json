@@ -1,0 +1,172 @@
+{
+  "displayFieldName": "NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "ID": "ID",
+    "OPSCODE": "OPSCODE",
+    "NAME": "NAME",
+    "REGION_UNIT": "REGION_UNIT",
+    "OTA": "OTA",
+    "FOREAS": "FOREAS",
+    "OBJECTID_1": "OBJECTID_1",
+    "GLOBALID": "GLOBALID",
+    "PREHISTORY_CLASSIC_ROMAN": "PREHISTORY_CLASSIC_ROMAN",
+    "BYZANTINE_METABYZANTINE": "BYZANTINE_METABYZANTINE",
+    "NEW_AGE": "NEW_AGE"
+  },
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "OPSCODE",
+      "type": "esriFieldTypeString",
+      "alias": "OPSCODE",
+      "length": 255
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 1000
+    },
+    {
+      "name": "REGION_UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_UNIT",
+      "length": 200
+    },
+    {
+      "name": "OTA",
+      "type": "esriFieldTypeString",
+      "alias": "OTA",
+      "length": 200
+    },
+    {
+      "name": "FOREAS",
+      "type": "esriFieldTypeString",
+      "alias": "FOREAS",
+      "length": 4000
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeDouble",
+      "alias": "OBJECTID_1"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "esriFieldTypeString",
+      "alias": "GLOBALID",
+      "length": 38
+    },
+    {
+      "name": "PREHISTORY_CLASSIC_ROMAN",
+      "type": "esriFieldTypeDouble",
+      "alias": "PREHISTORY_CLASSIC_ROMAN"
+    },
+    {
+      "name": "BYZANTINE_METABYZANTINE",
+      "type": "esriFieldTypeDouble",
+      "alias": "BYZANTINE_METABYZANTINE"
+    },
+    {
+      "name": "NEW_AGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "NEW_AGE"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "ID": 174109,
+        "OPSCODE": "SPAYXQA8A01",
+        "NAME": "Καστέλλι Κισσάμου, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{776D7F34-7A52-41DC-9B87-AD5E0AAA3A69}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2633096.8,
+        "y": 4231296.84
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "ID": 167381,
+        "OPSCODE": "SPABVED5S01",
+        "NAME": "Φαράγγι Σαμαριάς, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΣΦΑΚΙΩΝ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D0CC828F-ADFF-45FF-B6DF-C3CD0D46C369}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2666956.02,
+        "y": 4203884.01
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "ID": 167373,
+        "OPSCODE": "SPA1YWTTL01",
+        "NAME": "Ελαφονήσι, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FFC39AE0-931F-48FE-AF72-78B0C4D8D529}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2619700.25,
+        "y": 4200647.16
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "ID": 167373,
+        "OPSCODE": "SPA1YWTTL01",
+        "NAME": "Ελαφονήσι, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E41192F3-A9D6-41C8-AA91-4196636A0129}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2620634.81,
+        "y": 4200851.77
+      }
+    }
+  ]
+}

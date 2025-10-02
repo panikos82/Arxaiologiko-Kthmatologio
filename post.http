@@ -1,0 +1,16 @@
+GET https://ops.arxaiologikoktimatologio.gov.gr/arcgisproxyportal/proxy.ashx?https://ops.arxaiologikoktimatologio.gov.gr/arcgis/rest/services/Portal/MonumentsPortal/MapServer/2/query
+    ?f=json
+    &returnGeometry=true
+    &spatialRel=esriSpatialRelIntersects
+    &maxAllowableOffset=19
+    &geometry={"xmin":1982470.78,"ymin":4460843.37,"xmax":3475744.60,"ymax":4668816.60,"spatialReference":{"wkid":102100}}
+    &geometryType=esriGeometryEnvelope
+    &inSR=102100
+    &outFields=*
+    &outSR=102100
+Accept: */*
+Accept-Language: en-US,en;q=0.9
+Connection: keep-alive
+Referer: https://www.arxaiologikoktimatologio.gov.gr/
+Origin: https://www.arxaiologikoktimatologio.gov.gr
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36

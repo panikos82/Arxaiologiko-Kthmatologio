@@ -1,0 +1,3665 @@
+
+{
+  "displayFieldName": "NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "ID": "ID",
+    "OPSCODE": "OPSCODE",
+    "NAME": "NAME",
+    "REGION_UNIT": "REGION_UNIT",
+    "OTA": "OTA",
+    "FOREAS": "FOREAS",
+    "OBJECTID_1": "OBJECTID_1",
+    "GLOBALID": "GLOBALID",
+    "SHAPE_Length": "SHAPE_Length",
+    "PREHISTORY_CLASSIC_ROMAN": "PREHISTORY_CLASSIC_ROMAN",
+    "BYZANTINE_METABYZANTINE": "BYZANTINE_METABYZANTINE",
+    "NEW_AGE": "NEW_AGE"
+  },
+  "geometryType": "esriGeometryPolyline",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "OPSCODE",
+      "type": "esriFieldTypeString",
+      "alias": "OPSCODE",
+      "length": 255
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 1000
+    },
+    {
+      "name": "REGION_UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_UNIT",
+      "length": 200
+    },
+    {
+      "name": "OTA",
+      "type": "esriFieldTypeString",
+      "alias": "OTA",
+      "length": 200
+    },
+    {
+      "name": "FOREAS",
+      "type": "esriFieldTypeString",
+      "alias": "FOREAS",
+      "length": 4000
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeDouble",
+      "alias": "OBJECTID_1"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "esriFieldTypeString",
+      "alias": "GLOBALID",
+      "length": 38
+    },
+    {
+      "name": "SHAPE_Length",
+      "type": "esriFieldTypeDouble",
+      "alias": "SHAPE_Length"
+    },
+    {
+      "name": "PREHISTORY_CLASSIC_ROMAN",
+      "type": "esriFieldTypeDouble",
+      "alias": "PREHISTORY_CLASSIC_ROMAN"
+    },
+    {
+      "name": "BYZANTINE_METABYZANTINE",
+      "type": "esriFieldTypeDouble",
+      "alias": "BYZANTINE_METABYZANTINE"
+    },
+    {
+      "name": "NEW_AGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "NEW_AGE"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 11,
+        "ID": 28450,
+        "OPSCODE": "ZON41LCIP01",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Α1",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{6E6B0C3C-890F-4D41-BD2C-9DB1791F1990}",
+        "SHAPE_Length": 2545.2521504904048,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2709458,
+              4528765
+            ],
+            [
+              2709081,
+              4529155
+            ],
+            [
+              2709174,
+              4529365
+            ],
+            [
+              2709612,
+              4529549
+            ],
+            [
+              2709827,
+              4529405
+            ],
+            [
+              2709844,
+              4529151
+            ],
+            [
+              2709655,
+              4528829
+            ],
+            [
+              2709675,
+              4529143
+            ],
+            [
+              2709521,
+              4529198
+            ],
+            [
+              2709458,
+              4528765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 18,
+        "ID": 28555,
+        "OPSCODE": "ZON2MQVZO01",
+        "NAME": "Σάμη Κεφαλονιάς, Ζώνη Α ",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A83477F5-E195-44FF-A186-B5CC4CF9F908}",
+        "SHAPE_Length": 6935.3251750845648,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2299154,
+              4615669
+            ],
+            [
+              2298465,
+              4614619
+            ],
+            [
+              2298216,
+              4613924
+            ],
+            [
+              2298413,
+              4613821
+            ],
+            [
+              2298317,
+              4613611
+            ],
+            [
+              2298571,
+              4613400
+            ],
+            [
+              2298819,
+              4613552
+            ],
+            [
+              2299094,
+              4614299
+            ],
+            [
+              2300739,
+              4615068
+            ],
+            [
+              2300786,
+              4617130
+            ],
+            [
+              2300168,
+              4616959
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 19,
+        "ID": 28556,
+        "OPSCODE": "ZONS8CMN501",
+        "NAME": "Ιερά Ασκληπιού και Απόλλωνα Μαλεάτα, Επίδαυρος, Ζώνη Α",
+        "REGION_UNIT": "ΑΡΓΟΛΙΔΑΣ",
+        "OTA": "ΕΠΙΔΑΥΡΟΥ",
+        "FOREAS": "ΕΦΑ Αργολίδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{1C37B4BA-13A4-4F4D-BC54-5AFDA164B62A}",
+        "SHAPE_Length": 14994.63107462769,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2567683,
+              4524047
+            ],
+            [
+              2568213,
+              4525357
+            ],
+            [
+              2569248,
+              4525969
+            ],
+            [
+              2571025,
+              4524686
+            ],
+            [
+              2570614,
+              4521490
+            ],
+            [
+              2568639,
+              4520247
+            ],
+            [
+              2565599,
+              4519799
+            ],
+            [
+              2565177,
+              4521511
+            ],
+            [
+              2565741,
+              4522780
+            ],
+            [
+              2567507,
+              4523750
+            ],
+            [
+              2567683,
+              4524047
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 20,
+        "ID": 28581,
+        "OPSCODE": "ZONN8AJJL01",
+        "NAME": "Καλαπόδι Αταλάντης, Φθιώτιδα, Ζώνη Β",
+        "REGION_UNIT": "ΦΘΙΩΤΙΔΑΣ",
+        "OTA": "ΛΟΚΡΩΝ",
+        "FOREAS": "ΕΦΑ Φθιώτιδος και Ευρυτανίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{946CCD74-CBD6-498F-AC08-BB54D1BA20C3}",
+        "SHAPE_Length": 6716.7141619691611,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2547816,
+              4669117
+            ],
+            [
+              2548174,
+              4668878
+            ],
+            [
+              2548375,
+              4668463
+            ],
+            [
+              2548967,
+              4668451
+            ],
+            [
+              2549919,
+              4669010
+            ],
+            [
+              2550117,
+              4669851
+            ],
+            [
+              2549193,
+              4670958
+            ],
+            [
+              2548025,
+              4671065
+            ],
+            [
+              2547533,
+              4670857
+            ],
+            [
+              2547451,
+              4669797
+            ],
+            [
+              2547886,
+              4669365
+            ],
+            [
+              2547816,
+              4669117
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 21,
+        "ID": 28595,
+        "OPSCODE": "ZONYVKYQP01",
+        "NAME": "Αϊσώματα Αγίου Κωνσταντίνου, Φθιώτιδα, Ζώνη Β",
+        "REGION_UNIT": "ΦΘΙΩΤΙΔΑΣ",
+        "OTA": "ΜΩΛΟΥ - ΑΓΙΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥ",
+        "FOREAS": "ΕΦΑ Φθιώτιδος και Ευρυτανίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{56E9B8EE-2473-463B-8B1E-1F50A71BBD82}",
+        "SHAPE_Length": 2010.289781477218,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2544754,
+              4685810
+            ],
+            [
+              2544805,
+              4686092
+            ],
+            [
+              2544531,
+              4686031
+            ],
+            [
+              2544552,
+              4685726
+            ],
+            [
+              2544344,
+              4685736
+            ],
+            [
+              2544347,
+              4685991
+            ],
+            [
+              2544190,
+              4686019
+            ],
+            [
+              2544140,
+              4685649
+            ],
+            [
+              2544366,
+              4685568
+            ],
+            [
+              2544754,
+              4685810
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 22,
+        "ID": 28604,
+        "OPSCODE": "ZONW45FNE01",
+        "NAME": "Αρχαία Λευκάδα, Ζώνη Α",
+        "REGION_UNIT": "ΛΕΥΚΑΔΑΣ",
+        "OTA": "ΛΕΥΚΑΔΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος",
+        "OBJECTID_1": null,
+        "GLOBALID": "{1D1A2C92-A86F-4D2A-975E-7C97BBC6003A}",
+        "SHAPE_Length": 2422.5148871983606,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2306376,
+              4694990
+            ],
+            [
+              2305913,
+              4694765
+            ],
+            [
+              2305956,
+              4694648
+            ],
+            [
+              2306304,
+              4694729
+            ],
+            [
+              2306464,
+              4694383
+            ],
+            [
+              2306387,
+              4694154
+            ],
+            [
+              2306051,
+              4694155
+            ],
+            [
+              2306040,
+              4694047
+            ],
+            [
+              2306608,
+              4694090
+            ],
+            [
+              2306695,
+              4694301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 23,
+        "ID": 28604,
+        "OPSCODE": "ZONW45FNE01",
+        "NAME": "Αρχαία Λευκάδα, Ζώνη Α",
+        "REGION_UNIT": "ΛΕΥΚΑΔΑΣ",
+        "OTA": "ΛΕΥΚΑΔΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2EEE84BE-8D83-4D8E-9D19-01184E3DDE76}",
+        "SHAPE_Length": 2814.0701021030932,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2305604,
+              4695137
+            ],
+            [
+              2305569,
+              4695260
+            ],
+            [
+              2305450,
+              4695182
+            ],
+            [
+              2305435,
+              4694675
+            ],
+            [
+              2305137,
+              4694312
+            ],
+            [
+              2305324,
+              4693840
+            ],
+            [
+              2305470,
+              4693904
+            ],
+            [
+              2305301,
+              4694271
+            ],
+            [
+              2305677,
+              4694481
+            ],
+            [
+              2305604,
+              4695137
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 24,
+        "ID": 28604,
+        "OPSCODE": "ZONW45FNE01",
+        "NAME": "Αρχαία Λευκάδα, Ζώνη Α",
+        "REGION_UNIT": "ΛΕΥΚΑΔΑΣ",
+        "OTA": "ΛΕΥΚΑΔΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D5D0558D-9935-44CF-9856-3FE4A8D12DA5}",
+        "SHAPE_Length": 1455.7344624669886,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2305717,
+              4694160
+            ],
+            [
+              2305535,
+              4693991
+            ],
+            [
+              2305693,
+              4693925
+            ],
+            [
+              2305695,
+              4693729
+            ],
+            [
+              2305884,
+              4693902
+            ],
+            [
+              2305888,
+              4694338
+            ],
+            [
+              2305655,
+              4694337
+            ],
+            [
+              2305717,
+              4694160
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 25,
+        "ID": 28605,
+        "OPSCODE": "ZONXBXZ8M01",
+        "NAME": "Αρχαία Λευκάδα, Ζώνη Β1",
+        "REGION_UNIT": "ΛΕΥΚΑΔΑΣ",
+        "OTA": "ΛΕΥΚΑΔΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος",
+        "OBJECTID_1": null,
+        "GLOBALID": "{919CE1A3-BB83-446D-B8FC-9557850145CA}",
+        "SHAPE_Length": 4461.081736615366,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2305932,
+              4694070
+            ],
+            [
+              2305888,
+              4694338
+            ],
+            [
+              2305656,
+              4694338
+            ],
+            [
+              2305717,
+              4694160
+            ],
+            [
+              2305535,
+              4693992
+            ],
+            [
+              2305694,
+              4693926
+            ],
+            [
+              2305696,
+              4693730
+            ],
+            [
+              2305815,
+              4693767
+            ],
+            [
+              2305740,
+              4693640
+            ],
+            [
+              2305324,
+              4693841
+            ],
+            [
+              2305471,
+              4693904
+            ],
+            [
+              2305301,
+              4694272
+            ],
+            [
+              2305677,
+              4694481
+            ],
+            [
+              2305579,
+              4695034
+            ],
+            [
+              2305753,
+              4695254
+            ],
+            [
+              2306092,
+              4694420
+            ],
+            [
+              2306040,
+              4694047
+            ],
+            [
+              2305932,
+              4694070
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 27,
+        "ID": 28606,
+        "OPSCODE": "ZONG4GON701",
+        "NAME": "Αρχαία Λευκάδα, Ζώνη Β2",
+        "REGION_UNIT": "ΛΕΥΚΑΔΑΣ",
+        "OTA": "ΛΕΥΚΑΔΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8E152F85-0055-43EB-AFC2-3AF0A320EB72}",
+        "SHAPE_Length": 1408.4658494127666,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2306141,
+              4694139
+            ],
+            [
+              2306034,
+              4694651
+            ],
+            [
+              2306303,
+              4694729
+            ],
+            [
+              2306464,
+              4694383
+            ],
+            [
+              2306386,
+              4694154
+            ],
+            [
+              2306141,
+              4694139
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 34,
+        "ID": 28639,
+        "OPSCODE": "ZONO33NCU01",
+        "NAME": "Μαγούλα Γαλατά, Τροιζηνία, Ζώνη Β2",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΤΡΟΙΖΗΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{994850A8-3BAE-4485-8693-2E893A08B55C}",
+        "SHAPE_Length": 3921.4231753907761,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2608423,
+              4509529
+            ],
+            [
+              2608395,
+              4509362
+            ],
+            [
+              2608594,
+              4509286
+            ],
+            [
+              2608548,
+              4508750
+            ],
+            [
+              2606872,
+              4508825
+            ],
+            [
+              2606907,
+              4508952
+            ],
+            [
+              2607272,
+              4508958
+            ],
+            [
+              2608069,
+              4508797
+            ],
+            [
+              2608201,
+              4509169
+            ],
+            [
+              2608010,
+              4509608
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 35,
+        "ID": 28639,
+        "OPSCODE": "ZONO33NCU01",
+        "NAME": "Μαγούλα Γαλατά, Τροιζηνία, Ζώνη Β2",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΤΡΟΙΖΗΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{0C741EE3-EC31-42D1-BC49-0810FE553CFB}",
+        "SHAPE_Length": 393.22908819229963,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2608010,
+              4509608
+            ],
+            [
+              2608423,
+              4509529
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 36,
+        "ID": 28640,
+        "OPSCODE": "ZONS3958T01",
+        "NAME": "Μαγούλα Γαλατά, Τροιζηνία, Ζώνη Β1",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΤΡΟΙΖΗΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{0ABD7047-BB59-409B-9543-7656E7F9719E}",
+        "SHAPE_Length": 764.59474919907461,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2606232,
+              4510133
+            ],
+            [
+              2607057,
+              4509763
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 37,
+        "ID": 28640,
+        "OPSCODE": "ZONS3958T01",
+        "NAME": "Μαγούλα Γαλατά, Τροιζηνία, Ζώνη Β1",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΤΡΟΙΖΗΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{64F36B2C-8CCD-441A-9260-F979C9AB519F}",
+        "SHAPE_Length": 2525.2436172538519,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2606232,
+              4510133
+            ],
+            [
+              2606178,
+              4508796
+            ],
+            [
+              2606351,
+              4508808
+            ],
+            [
+              2606479,
+              4509612
+            ],
+            [
+              2607013,
+              4509489
+            ],
+            [
+              2607057,
+              4509763
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 49,
+        "ID": 28683,
+        "OPSCODE": "ZONSZZMR501",
+        "NAME": "Όρμος Οτζιά Κέας, Ζώνη Α ",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{35D705B9-DE49-48C8-8D88-4453F43EF6EF}",
+        "SHAPE_Length": 2184.5323216694169,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2711923,
+              4535000
+            ],
+            [
+              2712158,
+              4534241
+            ],
+            [
+              2712066,
+              4533708
+            ],
+            [
+              2712409,
+              4533735
+            ],
+            [
+              2712412,
+              4534063
+            ],
+            [
+              2712879,
+              4534530
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 50,
+        "ID": 28684,
+        "OPSCODE": "ZONZ1OVTB01",
+        "NAME": "Όρμος Οτζιά Κέας, Ζώνη Β",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7F8AB885-769A-4B3F-AD37-CFDDA9860F8F}",
+        "SHAPE_Length": 5158.3612238514943,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2711923,
+              4535000
+            ],
+            [
+              2712158,
+              4534241
+            ],
+            [
+              2712072,
+              4533634
+            ],
+            [
+              2711516,
+              4533526
+            ],
+            [
+              2711361,
+              4532790
+            ],
+            [
+              2710773,
+              4532318
+            ],
+            [
+              2710198,
+              4532438
+            ],
+            [
+              2709981,
+              4532707
+            ],
+            [
+              2709937,
+              4534082
+            ],
+            [
+              2709641,
+              4534460
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 51,
+        "ID": 28684,
+        "OPSCODE": "ZONZ1OVTB01",
+        "NAME": "Όρμος Οτζιά Κέας, Ζώνη Β",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4FDE6B8A-133B-42AF-9C40-E9C5A7A80C9F}",
+        "SHAPE_Length": 1675.1560580185528,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2712879,
+              4534530
+            ],
+            [
+              2712412,
+              4534063
+            ],
+            [
+              2712409,
+              4533735
+            ],
+            [
+              2712598,
+              4533698
+            ],
+            [
+              2712879,
+              4534530
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 98,
+        "ID": 32843,
+        "OPSCODE": "ZONB70AEM01",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Α",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{71FE4FD3-EA1F-44C2-A93B-AA869317AAEF}",
+        "SHAPE_Length": 953.26918028974239,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2702541,
+              4523829
+            ],
+            [
+              2702921,
+              4523688
+            ],
+            [
+              2702599,
+              4523532
+            ],
+            [
+              2702541,
+              4523829
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 99,
+        "ID": 32843,
+        "OPSCODE": "ZONB70AEM01",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Α",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{767CC3D1-FB58-4238-B08B-67ED690E70E0}",
+        "SHAPE_Length": 359.76005270687727,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2703303,
+              4523142
+            ],
+            [
+              2703453,
+              4523145
+            ],
+            [
+              2703470,
+              4523242
+            ],
+            [
+              2703303,
+              4523142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 100,
+        "ID": 32843,
+        "OPSCODE": "ZONB70AEM01",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Α",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8B105F67-AAE5-4427-BB4E-4D6088970467}",
+        "SHAPE_Length": 1640.9295176951814,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2702340,
+              4522840
+            ],
+            [
+              2702845,
+              4522474
+            ],
+            [
+              2702624,
+              4522322
+            ],
+            [
+              2701534,
+              4522541
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 101,
+        "ID": 32844,
+        "OPSCODE": "ZONL6IIH301",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Β1",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{322D0E3E-6352-4712-AEB4-EEDAF2F5CFCA}",
+        "SHAPE_Length": 3736.9862429610353,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2701534,
+              4522541
+            ],
+            [
+              2702624,
+              4522322
+            ],
+            [
+              2702845,
+              4522474
+            ],
+            [
+              2702523,
+              4522758
+            ],
+            [
+              2703277,
+              4522638
+            ],
+            [
+              2703052,
+              4522566
+            ],
+            [
+              2703045,
+              4522282
+            ],
+            [
+              2702451,
+              4521897
+            ],
+            [
+              2701832,
+              4521931
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 102,
+        "ID": 32844,
+        "OPSCODE": "ZONL6IIH301",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Β1",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3D30136C-B78A-4E9C-A949-8054F8193775}",
+        "SHAPE_Length": 3668.1500462646059,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2701666,
+              4523685
+            ],
+            [
+              2702234,
+              4523988
+            ],
+            [
+              2702541,
+              4523829
+            ],
+            [
+              2702599,
+              4523532
+            ],
+            [
+              2703279,
+              4523830
+            ],
+            [
+              2703569,
+              4523573
+            ],
+            [
+              2703504,
+              4523100
+            ],
+            [
+              2703470,
+              4523242
+            ],
+            [
+              2702464,
+              4523230
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 103,
+        "ID": 32845,
+        "OPSCODE": "ZON0KLAN201",
+        "NAME": "Ποίσσες- Τούρκος Κέας, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{0AD5CDA0-6EE5-4627-A0F2-4E27BA5442C5}",
+        "SHAPE_Length": 2218.9388295824779,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2702464,
+              4523230
+            ],
+            [
+              2703453,
+              4523145
+            ],
+            [
+              2703467,
+              4522695
+            ],
+            [
+              2702916,
+              4522634
+            ],
+            [
+              2702369,
+              4522842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 113,
+        "ID": 32890,
+        "OPSCODE": "ZON51VBDJ01",
+        "NAME": "Αρχαία Ήλιδα, Ζώνη Α",
+        "REGION_UNIT": "ΗΛΕΙΑΣ",
+        "OTA": "ΗΛΙΔΑΣ",
+        "FOREAS": "ΕΦΑ Ηλείας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{689EBED0-B116-4D92-8209-84DDA352AC99}",
+        "SHAPE_Length": 8878.7004064925732,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2380546,
+              4564942
+            ],
+            [
+              2380657,
+              4564673
+            ],
+            [
+              2381208,
+              4564876
+            ],
+            [
+              2381453,
+              4564516
+            ],
+            [
+              2381431,
+              4563580
+            ],
+            [
+              2381108,
+              4563296
+            ],
+            [
+              2380909,
+              4563195
+            ],
+            [
+              2380378,
+              4563577
+            ],
+            [
+              2380052,
+              4562904
+            ],
+            [
+              2379119,
+              4563071
+            ],
+            [
+              2379214,
+              4563232
+            ],
+            [
+              2378717,
+              4563502
+            ],
+            [
+              2378518,
+              4563819
+            ],
+            [
+              2378276,
+              4563542
+            ],
+            [
+              2378034,
+              4564454
+            ],
+            [
+              2378220,
+              4564794
+            ],
+            [
+              2378626,
+              4564592
+            ],
+            [
+              2379119,
+              4564930
+            ],
+            [
+              2379319,
+              4564965
+            ],
+            [
+              2379752,
+              4564675
+            ],
+            [
+              2380546,
+              4564942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 114,
+        "ID": 32906,
+        "OPSCODE": "ZONC9U35C01",
+        "NAME": "Τίρυνθα, Αργολίδα, Ζώνη Α",
+        "REGION_UNIT": "ΑΡΓΟΛΙΔΑΣ",
+        "OTA": "ΝΑΥΠΛΙΕΩΝ",
+        "FOREAS": "ΕΦΑ Αργολίδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FADA8479-367D-4F27-9403-C6C9F35921AB}",
+        "SHAPE_Length": 3202.6932936023245,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2538004,
+              4522303
+            ],
+            [
+              2538857,
+              4522855
+            ],
+            [
+              2538381,
+              4523510
+            ],
+            [
+              2538109,
+              4523372
+            ],
+            [
+              2537588,
+              4523432
+            ],
+            [
+              2538004,
+              4522303
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 115,
+        "ID": 32913,
+        "OPSCODE": "ZON916O4Q01",
+        "NAME": "Πόρος Κεφαλονιάς, Ζώνη Α",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{12526B5E-8741-4165-8ADA-15FEED124BD5}",
+        "SHAPE_Length": 9914.6920621960962,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2312152,
+              4600634
+            ],
+            [
+              2311892,
+              4600422
+            ],
+            [
+              2311468,
+              4600457
+            ],
+            [
+              2311125,
+              4599960
+            ],
+            [
+              2310824,
+              4599925
+            ],
+            [
+              2310956,
+              4599781
+            ],
+            [
+              2310709,
+              4599459
+            ],
+            [
+              2310906,
+              4599254
+            ],
+            [
+              2310719,
+              4599146
+            ],
+            [
+              2310966,
+              4598858
+            ],
+            [
+              2310850,
+              4598576
+            ],
+            [
+              2311294,
+              4598547
+            ],
+            [
+              2311450,
+              4598716
+            ],
+            [
+              2311333,
+              4598850
+            ],
+            [
+              2311579,
+              4598956
+            ],
+            [
+              2312832,
+              4597133
+            ],
+            [
+              2312849,
+              4597623
+            ],
+            [
+              2313593,
+              4597914
+            ],
+            [
+              2313671,
+              4598520
+            ],
+            [
+              2313537,
+              4598979
+            ],
+            [
+              2313078,
+              4599328
+            ],
+            [
+              2312967,
+              4600189
+            ],
+            [
+              2312413,
+              4600678
+            ],
+            [
+              2312152,
+              4600634
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 116,
+        "ID": 32914,
+        "OPSCODE": "ZON419MJS01",
+        "NAME": "Πόρος Κεφαλονιάς, Ζώνη Β1α",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BB9972F7-CD58-4F5B-8664-1649BEB2CF5B}",
+        "SHAPE_Length": 1944.9363684779248,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2312365,
+              4600692
+            ],
+            [
+              2311982,
+              4601069
+            ],
+            [
+              2311555,
+              4600605
+            ],
+            [
+              2311878,
+              4600420
+            ],
+            [
+              2312365,
+              4600692
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 117,
+        "ID": 32915,
+        "OPSCODE": "ZON8WF72901",
+        "NAME": "Άγιος Γεώργιος Γραδού, Σκάλα Κεφαλονιάς, Ζώνη Α",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B37EB95D-40CF-4969-8217-5557AF65665E}",
+        "SHAPE_Length": 1266.5374779213168,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2316073,
+              4592877
+            ],
+            [
+              2316303,
+              4593475
+            ],
+            [
+              2316314,
+              4593036
+            ],
+            [
+              2316073,
+              4592877
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 118,
+        "ID": 32920,
+        "OPSCODE": "ZONS2FD1Q01",
+        "NAME": "Σάμη Κεφαλονιάς, Ζώνη Β",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{127976F4-2959-47A6-BCD4-8DC726821EBF}",
+        "SHAPE_Length": 5032.1041581926365,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2297112,
+              4615069
+            ],
+            [
+              2297444,
+              4612680
+            ],
+            [
+              2298571,
+              4613400
+            ],
+            [
+              2298317,
+              4613611
+            ],
+            [
+              2298413,
+              4613821
+            ],
+            [
+              2298216,
+              4613924
+            ],
+            [
+              2298376,
+              4614370
+            ],
+            [
+              2297480,
+              4614545
+            ],
+            [
+              2297423,
+              4614992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 119,
+        "ID": 32920,
+        "OPSCODE": "ZONS2FD1Q01",
+        "NAME": "Σάμη Κεφαλονιάς, Ζώνη Β",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8BA636F7-DC34-43D0-9242-25969B0731E1}",
+        "SHAPE_Length": 373.14503788515697,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2298893,
+              4615510
+            ],
+            [
+              2299008,
+              4615400
+            ],
+            [
+              2299154,
+              4615669
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 120,
+        "ID": 32922,
+        "OPSCODE": "ZONT6S1LC01",
+        "NAME": "Ι. Μονή Παναγίας Πραθίου, Άγιοι Θεόδωροι, Ζώνη Α",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΛΟΥΤΡΑΚΙΟΥ-ΑΓ.ΘΕΟΔΩΡΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{1FA2EBD0-1ABD-41B7-9014-A140BF142725}",
+        "SHAPE_Length": 1852.6412811212294,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2570859,
+              4581651
+            ],
+            [
+              2570872,
+              4581971
+            ],
+            [
+              2570599,
+              4582231
+            ],
+            [
+              2570118,
+              4582136
+            ],
+            [
+              2570227,
+              4581659
+            ],
+            [
+              2570859,
+              4581651
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 121,
+        "ID": 32923,
+        "OPSCODE": "ZONWFGKY101",
+        "NAME": "Ι. Μονή Παναγίας Πραθίου, Άγιοι Θεόδωροι, Ζώνη Β",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΛΟΥΤΡΑΚΙΟΥ-ΑΓ.ΘΕΟΔΩΡΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{28D25657-CBAE-4A17-9863-F5F1599BF173}",
+        "SHAPE_Length": 4934.7622193216175,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2570227,
+              4581659
+            ],
+            [
+              2570118,
+              4582136
+            ],
+            [
+              2570599,
+              4582231
+            ],
+            [
+              2570872,
+              4581971
+            ],
+            [
+              2571014,
+              4582558
+            ],
+            [
+              2570862,
+              4582682
+            ],
+            [
+              2569802,
+              4582245
+            ],
+            [
+              2569771,
+              4581575
+            ],
+            [
+              2569979,
+              4581335
+            ],
+            [
+              2570682,
+              4581156
+            ],
+            [
+              2570859,
+              4581651
+            ],
+            [
+              2570227,
+              4581659
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 123,
+        "ID": 32928,
+        "OPSCODE": "ZON8IYOJ601",
+        "NAME": "Κοσμάς Κορινθίας, Ζώνη Α ",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΚΟΡΙΝΘΙΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A269C350-2640-437A-9EEB-9189308F026C}",
+        "SHAPE_Length": 1449.1635092036306,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2552946,
+              4564797
+            ],
+            [
+              2552940,
+              4565019
+            ],
+            [
+              2553338,
+              4565172
+            ],
+            [
+              2553427,
+              4564714
+            ],
+            [
+              2552946,
+              4564797
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 124,
+        "ID": 32928,
+        "OPSCODE": "ZON8IYOJ601",
+        "NAME": "Κοσμάς Κορινθίας, Ζώνη Α ",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΚΟΡΙΝΘΙΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{601D15D6-EE72-4A8C-9E9C-02103861AC1B}",
+        "SHAPE_Length": 2015.4771338015755,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2555787,
+              4566621
+            ],
+            [
+              2556224,
+              4566786
+            ],
+            [
+              2555433,
+              4566096
+            ],
+            [
+              2555275,
+              4566151
+            ],
+            [
+              2555787,
+              4566621
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 125,
+        "ID": 32928,
+        "OPSCODE": "ZON8IYOJ601",
+        "NAME": "Κοσμάς Κορινθίας, Ζώνη Α ",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΚΟΡΙΝΘΙΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{831A2BAD-36E7-4673-A5FA-AF23E6F0445F}",
+        "SHAPE_Length": 2780.261780821158,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2553507,
+              4564949
+            ],
+            [
+              2554081,
+              4565112
+            ],
+            [
+              2554977,
+              4565719
+            ],
+            [
+              2554876,
+              4565807
+            ],
+            [
+              2553484,
+              4565075
+            ],
+            [
+              2553507,
+              4564949
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 128,
+        "ID": 32947,
+        "OPSCODE": "ZONVD8EOO01",
+        "NAME": "Κοσμάς Κορινθίας, Ζώνη Β2",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΚΟΡΙΝΘΙΩΝ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F18885C0-E7E6-4527-84BC-4125B5C9D701}",
+        "SHAPE_Length": 1238.6486341179377,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2554876,
+              4565807
+            ],
+            [
+              2554983,
+              4566052
+            ],
+            [
+              2555433,
+              4566096
+            ],
+            [
+              2555097,
+              4565636
+            ],
+            [
+              2554876,
+              4565807
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 131,
+        "ID": 33002,
+        "OPSCODE": "ZONJ08ZSU01",
+        "NAME": "Αιγόσθενα Αττικής,  Ζώνη Β",
+        "REGION_UNIT": "ΔΥΤΙΚΗΣ ΑΤΤΙΚΗΣ",
+        "OTA": "ΜΑΝΔΡΑΣ - ΕΙΔΥΛΛΙΑΣ",
+        "FOREAS": "ΕΦΑ Δυτικής Αττικής",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2894934A-8C1B-4EA6-8DDC-0C6B8F6735AE}",
+        "SHAPE_Length": 438.85150953665288,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2585367,
+              4600562
+            ],
+            [
+              2585571,
+              4600555
+            ],
+            [
+              2585377,
+              4600724
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 132,
+        "ID": 33002,
+        "OPSCODE": "ZONJ08ZSU01",
+        "NAME": "Αιγόσθενα Αττικής,  Ζώνη Β",
+        "REGION_UNIT": "ΔΥΤΙΚΗΣ ΑΤΤΙΚΗΣ",
+        "OTA": "ΜΑΝΔΡΑΣ - ΕΙΔΥΛΛΙΑΣ",
+        "FOREAS": "ΕΦΑ Δυτικής Αττικής",
+        "OBJECTID_1": null,
+        "GLOBALID": "{9DD76AC3-68BA-45C7-BCEC-1D57C04DBFF8}",
+        "SHAPE_Length": 130.77974749311304,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2585377,
+              4600724
+            ],
+            [
+              2585367,
+              4600562
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 135,
+        "ID": 33025,
+        "OPSCODE": "ZONCTWAPD01",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Α2",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{ECC92DC4-B2BE-40E9-AC36-76CDE7F03C9D}",
+        "SHAPE_Length": 2595.7273600199833,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2710702,
+              4529247
+            ],
+            [
+              2710562,
+              4529044
+            ],
+            [
+              2710842,
+              4528615
+            ],
+            [
+              2710772,
+              4528399
+            ],
+            [
+              2710337,
+              4528354
+            ],
+            [
+              2710101,
+              4529068
+            ],
+            [
+              2710287,
+              4529045
+            ],
+            [
+              2710567,
+              4529438
+            ],
+            [
+              2710702,
+              4529247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 136,
+        "ID": 33026,
+        "OPSCODE": "ZONCCU70W01",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Β1",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{979B76FD-8C04-4649-8DB8-8368DD64DB9F}",
+        "SHAPE_Length": 7830.1034336964203,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2709458,
+              4528765
+            ],
+            [
+              2709103,
+              4528880
+            ],
+            [
+              2709055,
+              4529401
+            ],
+            [
+              2708710,
+              4529671
+            ],
+            [
+              2708824,
+              4529991
+            ],
+            [
+              2709156,
+              4529526
+            ],
+            [
+              2709603,
+              4529975
+            ],
+            [
+              2710322,
+              4530004
+            ],
+            [
+              2710372,
+              4529892
+            ],
+            [
+              2709676,
+              4529648
+            ],
+            [
+              2709939,
+              4529337
+            ],
+            [
+              2710223,
+              4529484
+            ],
+            [
+              2710454,
+              4529324
+            ],
+            [
+              2710287,
+              4529045
+            ],
+            [
+              2710101,
+              4529068
+            ],
+            [
+              2710177,
+              4528553
+            ],
+            [
+              2710019,
+              4528585
+            ],
+            [
+              2709893,
+              4528893
+            ],
+            [
+              2709655,
+              4528829
+            ],
+            [
+              2709853,
+              4529273
+            ],
+            [
+              2709612,
+              4529549
+            ],
+            [
+              2709174,
+              4529365
+            ],
+            [
+              2709081,
+              4529155
+            ],
+            [
+              2709458,
+              4528765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 137,
+        "ID": 33026,
+        "OPSCODE": "ZONCCU70W01",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Β1",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{600D109F-8158-43E4-9524-8C936000C822}",
+        "SHAPE_Length": 7600.2124646634957,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2709602,
+              4528461
+            ],
+            [
+              2710217,
+              4528289
+            ],
+            [
+              2710498,
+              4528429
+            ],
+            [
+              2710723,
+              4528338
+            ],
+            [
+              2710842,
+              4528615
+            ],
+            [
+              2710602,
+              4529133
+            ],
+            [
+              2711403,
+              4529350
+            ],
+            [
+              2711272,
+              4528839
+            ],
+            [
+              2710630,
+              4528066
+            ],
+            [
+              2710046,
+              4528176
+            ],
+            [
+              2709679,
+              4527639
+            ],
+            [
+              2709346,
+              4527674
+            ],
+            [
+              2709227,
+              4527934
+            ],
+            [
+              2708500,
+              4528224
+            ],
+            [
+              2708418,
+              4528567
+            ],
+            [
+              2708790,
+              4528883
+            ],
+            [
+              2709254,
+              4528417
+            ],
+            [
+              2709494,
+              4528334
+            ],
+            [
+              2709602,
+              4528461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 138,
+        "ID": 33027,
+        "OPSCODE": "ZONLRTRW501",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{6CD298F0-F27D-4257-8296-A0F18CDDE87E}",
+        "SHAPE_Length": 935.79260205884714,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2710214,
+              4528627
+            ],
+            [
+              2709935,
+              4528425
+            ],
+            [
+              2710337,
+              4528354
+            ],
+            [
+              2710214,
+              4528627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 139,
+        "ID": 33027,
+        "OPSCODE": "ZONLRTRW501",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E1739E12-9345-45BB-AC25-5378B44F49D3}",
+        "SHAPE_Length": 6280.8740259817996,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2708824,
+              4529991
+            ],
+            [
+              2708944,
+              4530184
+            ],
+            [
+              2709301,
+              4529972
+            ],
+            [
+              2710218,
+              4530233
+            ],
+            [
+              2710258,
+              4530420
+            ],
+            [
+              2710541,
+              4530542
+            ],
+            [
+              2710915,
+              4530060
+            ],
+            [
+              2710454,
+              4529324
+            ],
+            [
+              2710223,
+              4529484
+            ],
+            [
+              2709939,
+              4529337
+            ],
+            [
+              2709676,
+              4529648
+            ],
+            [
+              2710372,
+              4529892
+            ],
+            [
+              2710322,
+              4530004
+            ],
+            [
+              2709603,
+              4529975
+            ],
+            [
+              2709156,
+              4529526
+            ],
+            [
+              2708824,
+              4529991
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 140,
+        "ID": 33027,
+        "OPSCODE": "ZONLRTRW501",
+        "NAME": "Ιουλίδα (Χώρα) Κέας, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΑΣ-ΚΥΘΝΟΥ",
+        "OTA": "ΚΕΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{333AC0F9-5F44-4D79-ADAF-9F54B8366DF9}",
+        "SHAPE_Length": 4341.040936224339,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2708418,
+              4528567
+            ],
+            [
+              2708495,
+              4528662
+            ],
+            [
+              2707983,
+              4529090
+            ],
+            [
+              2708619,
+              4529430
+            ],
+            [
+              2708710,
+              4529671
+            ],
+            [
+              2709055,
+              4529401
+            ],
+            [
+              2709103,
+              4528880
+            ],
+            [
+              2709458,
+              4528765
+            ],
+            [
+              2709602,
+              4528461
+            ],
+            [
+              2709494,
+              4528334
+            ],
+            [
+              2709254,
+              4528417
+            ],
+            [
+              2708790,
+              4528883
+            ],
+            [
+              2708418,
+              4528567
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 151,
+        "ID": 33157,
+        "OPSCODE": "ZONYPTY9H01",
+        "NAME": "Λαζάρηδες, Αίγινα, Ζώνη Β1",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΑΙΓΙΝΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F43D5599-0F98-4B30-BA66-3A62EC695C02}",
+        "SHAPE_Length": 383.54495507940885,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2616516,
+              4540190
+            ],
+            [
+              2616674,
+              4540123
+            ],
+            [
+              2616587,
+              4540102
+            ],
+            [
+              2616516,
+              4540190
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 152,
+        "ID": 33161,
+        "OPSCODE": "ZONQDKZWM01",
+        "NAME": "Ιερό Ποσειδώνα, Πόρος, Ζώνη Β1",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΠΟΡΟΥ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3072DEA7-41AD-4125-8425-E54998B4297D}",
+        "SHAPE_Length": 81.922397952962996,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2614144,
+              4513403
+            ],
+            [
+              2614096,
+              4513482
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 153,
+        "ID": 33161,
+        "OPSCODE": "ZONQDKZWM01",
+        "NAME": "Ιερό Ποσειδώνα, Πόρος, Ζώνη Β1",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΠΟΡΟΥ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{0005DC35-6CD5-4555-88C8-24C0454F2F50}",
+        "SHAPE_Length": 5632.739855224846,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2614144,
+              4513403
+            ],
+            [
+              2613891,
+              4513009
+            ],
+            [
+              2613951,
+              4512679
+            ],
+            [
+              2613754,
+              4512805
+            ],
+            [
+              2613795,
+              4512609
+            ],
+            [
+              2613419,
+              4512519
+            ],
+            [
+              2613378,
+              4512644
+            ],
+            [
+              2613016,
+              4512477
+            ],
+            [
+              2613073,
+              4512010
+            ],
+            [
+              2612770,
+              4512149
+            ],
+            [
+              2612865,
+              4512674
+            ],
+            [
+              2612202,
+              4513132
+            ],
+            [
+              2613592,
+              4513715
+            ],
+            [
+              2613633,
+              4513943
+            ],
+            [
+              2613942,
+              4513493
+            ],
+            [
+              2614096,
+              4513482
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 154,
+        "ID": 33171,
+        "OPSCODE": "ZONSIUJCT01",
+        "NAME": "Κάστρο Αγίου Γεωργίου Κάστρου, Κεφαλονιά, Ζώνη Β1",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7840B163-04B1-4F14-8305-8687B83A8AB4}",
+        "SHAPE_Length": 1076.6453268900996,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2288282,
+              4598924
+            ],
+            [
+              2288073,
+              4599011
+            ],
+            [
+              2288272,
+              4599171
+            ],
+            [
+              2288673,
+              4598978
+            ],
+            [
+              2288282,
+              4598924
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 155,
+        "ID": 33172,
+        "OPSCODE": "ZONZKTYXM01",
+        "NAME": "Κάστρο Αγίου Γεωργίου Κάστρου, Κεφαλονιά, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{508860E7-D0B9-4D3D-855C-2995DE429806}",
+        "SHAPE_Length": 4106.6229630126245,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2287078,
+              4599395
+            ],
+            [
+              2287251,
+              4598823
+            ],
+            [
+              2287753,
+              4598519
+            ],
+            [
+              2288199,
+              4598466
+            ],
+            [
+              2288983,
+              4598689
+            ],
+            [
+              2288883,
+              4598989
+            ],
+            [
+              2288553,
+              4598677
+            ],
+            [
+              2287600,
+              4598726
+            ],
+            [
+              2287356,
+              4598853
+            ],
+            [
+              2287078,
+              4599395
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 162,
+        "ID": 33269,
+        "OPSCODE": "ZONH2V84T01",
+        "NAME": "Αρχαία Νεμέα, Αργολίδα, Ζώνη Α",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΝΕΜΕΑΣ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{461B37D4-C25D-4221-9D51-EB2BC21964A4}",
+        "SHAPE_Length": 8943.4366472381189,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2529260,
+              4552847
+            ],
+            [
+              2529190,
+              4553040
+            ],
+            [
+              2529457,
+              4553848
+            ],
+            [
+              2529259,
+              4553894
+            ],
+            [
+              2529131,
+              4553727
+            ],
+            [
+              2529114,
+              4553890
+            ],
+            [
+              2528719,
+              4554125
+            ],
+            [
+              2528411,
+              4553840
+            ],
+            [
+              2528220,
+              4553214
+            ],
+            [
+              2527573,
+              4553215
+            ],
+            [
+              2527701,
+              4552792
+            ],
+            [
+              2527827,
+              4552804
+            ],
+            [
+              2527863,
+              4552359
+            ],
+            [
+              2528049,
+              4552381
+            ],
+            [
+              2528028,
+              4552158
+            ],
+            [
+              2528247,
+              4551988
+            ],
+            [
+              2528396,
+              4551120
+            ],
+            [
+              2528523,
+              4551105
+            ],
+            [
+              2528429,
+              4551260
+            ],
+            [
+              2528513,
+              4551424
+            ],
+            [
+              2528595,
+              4551312
+            ],
+            [
+              2528679,
+              4551589
+            ],
+            [
+              2528748,
+              4551488
+            ],
+            [
+              2528994,
+              4551685
+            ],
+            [
+              2529245,
+              4551633
+            ],
+            [
+              2529242,
+              4551910
+            ],
+            [
+              2528973,
+              4551888
+            ],
+            [
+              2529331,
+              4552176
+            ],
+            [
+              2529236,
+              4552379
+            ],
+            [
+              2529412,
+              4552390
+            ],
+            [
+              2529029,
+              4552428
+            ],
+            [
+              2529260,
+              4552847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 163,
+        "ID": 33270,
+        "OPSCODE": "ZONZ96WG701",
+        "NAME": "Αρχαία Νεμέα, Αργολίδα, Ζώνη Β1",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΝΕΜΕΑΣ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{5E54B10D-5B80-482C-9713-637BDF4267C6}",
+        "SHAPE_Length": 2651.3831370177854,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2527701,
+              4552792
+            ],
+            [
+              2527573,
+              4553215
+            ],
+            [
+              2527337,
+              4553213
+            ],
+            [
+              2526910,
+              4552419
+            ],
+            [
+              2527101,
+              4552267
+            ],
+            [
+              2527572,
+              4552364
+            ],
+            [
+              2527599,
+              4552520
+            ],
+            [
+              2527295,
+              4552688
+            ],
+            [
+              2527701,
+              4552792
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 164,
+        "ID": 33271,
+        "OPSCODE": "ZON0SB9CE01",
+        "NAME": "Αρχαία Νεμέα, Αργολίδα, Ζώνη Β2",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΝΕΜΕΑΣ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{193F6877-96A7-42AB-B044-8CA215EAC682}",
+        "SHAPE_Length": 3364.6379866703842,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2527337,
+              4554205
+            ],
+            [
+              2527430,
+              4554309
+            ],
+            [
+              2527249,
+              4554431
+            ],
+            [
+              2527222,
+              4554690
+            ],
+            [
+              2526576,
+              4554857
+            ],
+            [
+              2526081,
+              4554623
+            ],
+            [
+              2525972,
+              4554336
+            ],
+            [
+              2525976,
+              4554118
+            ],
+            [
+              2526448,
+              4553682
+            ],
+            [
+              2526948,
+              4553687
+            ],
+            [
+              2527337,
+              4554205
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 165,
+        "ID": 33272,
+        "OPSCODE": "ZONXEBMV301",
+        "NAME": "Αρχαία Νεμέα, Αργολίδα, Ζώνη Β3",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΝΕΜΕΑΣ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{6B7F778C-42AB-4F78-BB3A-5C9C2C5BFE70}",
+        "SHAPE_Length": 4834.7655364449765,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2528658,
+              4554227
+            ],
+            [
+              2528007,
+              4554502
+            ],
+            [
+              2527984,
+              4554744
+            ],
+            [
+              2527499,
+              4554386
+            ],
+            [
+              2526614,
+              4553280
+            ],
+            [
+              2528220,
+              4553214
+            ],
+            [
+              2528658,
+              4554227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 166,
+        "ID": 33273,
+        "OPSCODE": "ZON9NDP0Y01",
+        "NAME": "Αρχαία Νεμέα, Αργολίδα, Ζώνη Β4",
+        "REGION_UNIT": "ΚΟΡΙΝΘΙΑΣ",
+        "OTA": "ΝΕΜΕΑΣ",
+        "FOREAS": "ΕΦΑ Κορινθίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3BF40BE0-5786-4347-9DA7-085F92462386}",
+        "SHAPE_Length": 6154.8972161434785,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2529414,
+              4552390
+            ],
+            [
+              2530012,
+              4552492
+            ],
+            [
+              2529891,
+              4552961
+            ],
+            [
+              2530078,
+              4553752
+            ],
+            [
+              2529845,
+              4554338
+            ],
+            [
+              2528852,
+              4554702
+            ],
+            [
+              2528635,
+              4554135
+            ],
+            [
+              2528928,
+              4554050
+            ],
+            [
+              2529131,
+              4553727
+            ],
+            [
+              2529259,
+              4553894
+            ],
+            [
+              2529457,
+              4553848
+            ],
+            [
+              2529190,
+              4553040
+            ],
+            [
+              2529265,
+              4552733
+            ],
+            [
+              2529023,
+              4552456
+            ],
+            [
+              2529414,
+              4552390
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 168,
+        "ID": 33312,
+        "OPSCODE": "ZON11W0HQ01",
+        "NAME": "Πόρος Κεφαλονιάς, Ζώνη Β2",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{109B15DD-E897-426E-995E-3BEC631EF5CA}",
+        "SHAPE_Length": 3721.7142898520146,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2313593,
+              4597914
+            ],
+            [
+              2313671,
+              4598520
+            ],
+            [
+              2313537,
+              4598979
+            ],
+            [
+              2313078,
+              4599328
+            ],
+            [
+              2313118,
+              4599758
+            ],
+            [
+              2313488,
+              4599544
+            ],
+            [
+              2313459,
+              4599340
+            ],
+            [
+              2313716,
+              4598976
+            ],
+            [
+              2313755,
+              4597914
+            ],
+            [
+              2313593,
+              4597914
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 169,
+        "ID": 33313,
+        "OPSCODE": "ZONPB7KMI01",
+        "NAME": "Πόρος Κεφαλονιάς, Ζώνη Β3",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{96D561D3-8BB1-4213-A29B-735BD090F32A}",
+        "SHAPE_Length": 2509.1118314146993,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2310850,
+              4598576
+            ],
+            [
+              2310717,
+              4598511
+            ],
+            [
+              2310423,
+              4599245
+            ],
+            [
+              2310716,
+              4599573
+            ],
+            [
+              2310907,
+              4599288
+            ],
+            [
+              2310742,
+              4599262
+            ],
+            [
+              2310747,
+              4599002
+            ],
+            [
+              2310966,
+              4598858
+            ],
+            [
+              2310850,
+              4598576
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 170,
+        "ID": 33314,
+        "OPSCODE": "ZONZOM4SY01",
+        "NAME": "Πόρος Κεφαλονιάς, Ζώνη Β4",
+        "REGION_UNIT": "ΚΕΦΑΛΛΗΝΙΑΣ",
+        "OTA": "ΚΕΦΑΛΟΝΙΑΣ",
+        "FOREAS": "ΕΦΑ Κεφαλληνίας και Ιθάκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{AB331A17-7880-4D84-9230-D4AD26D69BB0}",
+        "SHAPE_Length": 25476.510405057103,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2310850,
+              4598576
+            ],
+            [
+              2310814,
+              4598230
+            ],
+            [
+              2311013,
+              4598350
+            ],
+            [
+              2311235,
+              4598238
+            ],
+            [
+              2311537,
+              4597526
+            ],
+            [
+              2312286,
+              4597066
+            ],
+            [
+              2312975,
+              4597013
+            ],
+            [
+              2313090,
+              4597506
+            ],
+            [
+              2314717,
+              4596954
+            ],
+            [
+              2315351,
+              4596952
+            ],
+            [
+              2315606,
+              4597276
+            ],
+            [
+              2313952,
+              4597971
+            ],
+            [
+              2313709,
+              4599406
+            ],
+            [
+              2314094,
+              4600501
+            ],
+            [
+              2313331,
+              4600076
+            ],
+            [
+              2312737,
+              4600946
+            ],
+            [
+              2312382,
+              4601062
+            ],
+            [
+              2312237,
+              4601400
+            ],
+            [
+              2309393,
+              4599592
+            ],
+            [
+              2309631,
+              4598699
+            ],
+            [
+              2310683,
+              4598721
+            ],
+            [
+              2310423,
+              4599245
+            ],
+            [
+              2310956,
+              4599781
+            ],
+            [
+              2310824,
+              4599925
+            ],
+            [
+              2311367,
+              4600166
+            ],
+            [
+              2311691,
+              4600800
+            ],
+            [
+              2312020,
+              4601073
+            ],
+            [
+              2312767,
+              4600455
+            ],
+            [
+              2313177,
+              4599663
+            ],
+            [
+              2313488,
+              4599544
+            ],
+            [
+              2313459,
+              4599340
+            ],
+            [
+              2313716,
+              4598976
+            ],
+            [
+              2313755,
+              4597914
+            ],
+            [
+              2313342,
+              4597894
+            ],
+            [
+              2312849,
+              4597623
+            ],
+            [
+              2312832,
+              4597133
+            ],
+            [
+              2311579,
+              4598956
+            ],
+            [
+              2311333,
+              4598850
+            ],
+            [
+              2311450,
+              4598716
+            ],
+            [
+              2311294,
+              4598547
+            ],
+            [
+              2310850,
+              4598576
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 242,
+        "ID": 33612,
+        "OPSCODE": "ZONFZ8I5D01",
+        "NAME": "Αρχαία Ολυμπία, Ζώνη Β2",
+        "REGION_UNIT": "ΗΛΕΙΑΣ",
+        "OTA": "ΑΡΧΑΙΑΣ ΟΛΥΜΠΙΑΣ",
+        "FOREAS": "ΕΦΑ Ηλείας,ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B2291D5A-5EF3-4F4C-92E8-4A4303C715F5}",
+        "SHAPE_Length": 1196.5457046231875,
+        "PREHISTORY_CLASSIC_ROMAN": null,
+        "BYZANTINE_METABYZANTINE": null,
+        "NEW_AGE": null
+      },
+      "geometry": {
+        "paths": [
+          [
+            [
+              2407724,
+              4530078
+            ],
+            [
+              2407826,
+              4529674
+            ],
+            [
+              2407658,
+              4529415
+            ],
+            [
+              2407724,
+              4530078
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

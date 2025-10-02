@@ -1,0 +1,191 @@
+{
+  "displayFieldName": "FIRST_NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "ID": "ID",
+    "FIRST_ID": "ID",
+    "FIRST_OPSCODE": "OPSCODE",
+    "FIRST_NAME": "NAME",
+    "FIRST_REGION_UNIT": "REGION_UNIT",
+    "FIRST_OTA": "OTA",
+    "FIRST_FOREAS": "FOREAS",
+    "FIRST_PREHISTORY_CLASSIC_ROMAN": "PREHISTORY_CLASSIC_ROMAN",
+    "FIRST_BYZANTINE_METABYZANTINE": "BYZANTINE_METABYZANTINE",
+    "FIRST_NEW_AGE": "NEW_AGE",
+    "ORIG_FID": "ORIG_FID"
+  },
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "FIRST_ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "FIRST_OPSCODE",
+      "type": "esriFieldTypeString",
+      "alias": "OPSCODE",
+      "length": 255
+    },
+    {
+      "name": "FIRST_NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 1000
+    },
+    {
+      "name": "FIRST_REGION_UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_UNIT",
+      "length": 200
+    },
+    {
+      "name": "FIRST_OTA",
+      "type": "esriFieldTypeString",
+      "alias": "OTA",
+      "length": 200
+    },
+    {
+      "name": "FIRST_FOREAS",
+      "type": "esriFieldTypeString",
+      "alias": "FOREAS",
+      "length": 4000
+    },
+    {
+      "name": "FIRST_PREHISTORY_CLASSIC_ROMAN",
+      "type": "esriFieldTypeDouble",
+      "alias": "PREHISTORY_CLASSIC_ROMAN"
+    },
+    {
+      "name": "FIRST_BYZANTINE_METABYZANTINE",
+      "type": "esriFieldTypeDouble",
+      "alias": "BYZANTINE_METABYZANTINE"
+    },
+    {
+      "name": "FIRST_NEW_AGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "NEW_AGE"
+    },
+    {
+      "name": "ORIG_FID",
+      "type": "esriFieldTypeInteger",
+      "alias": "ORIG_FID"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "ID": 167373,
+        "FIRST_ID": 167373,
+        "FIRST_OPSCODE": "SPA1YWTTL01",
+        "FIRST_NAME": "Ελαφονήσι, Χανιά",
+        "FIRST_REGION_UNIT": "ΧΑΝΙΩΝ",
+        "FIRST_OTA": "ΚΙΣΣΑΜΟΥ",
+        "FIRST_FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "FIRST_PREHISTORY_CLASSIC_ROMAN": 0,
+        "FIRST_BYZANTINE_METABYZANTINE": 1,
+        "FIRST_NEW_AGE": 1,
+        "ORIG_FID": 1
+      },
+      "geometry": {
+        "x": 2619700.25,
+        "y": 4200647.16
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "ID": 167373,
+        "FIRST_ID": 167373,
+        "FIRST_OPSCODE": "SPA1YWTTL01",
+        "FIRST_NAME": "Ελαφονήσι, Χανιά",
+        "FIRST_REGION_UNIT": "ΧΑΝΙΩΝ",
+        "FIRST_OTA": "ΚΙΣΣΑΜΟΥ",
+        "FIRST_FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "FIRST_PREHISTORY_CLASSIC_ROMAN": 0,
+        "FIRST_BYZANTINE_METABYZANTINE": 1,
+        "FIRST_NEW_AGE": 1,
+        "ORIG_FID": 2
+      },
+      "geometry": {
+        "x": 2620634.81,
+        "y": 4200851.77
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "ID": 167381,
+        "FIRST_ID": 167381,
+        "FIRST_OPSCODE": "SPABVED5S01",
+        "FIRST_NAME": "Φαράγγι Σαμαριάς, Χανιά",
+        "FIRST_REGION_UNIT": "ΧΑΝΙΩΝ",
+        "FIRST_OTA": "ΣΦΑΚΙΩΝ",
+        "FIRST_FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "FIRST_PREHISTORY_CLASSIC_ROMAN": 1,
+        "FIRST_BYZANTINE_METABYZANTINE": 0,
+        "FIRST_NEW_AGE": 1,
+        "ORIG_FID": 3
+      },
+      "geometry": {
+        "x": 2666956.02,
+        "y": 4203884.01
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "ID": 173663,
+        "FIRST_ID": 173663,
+        "FIRST_OPSCODE": "SPA2KFRMX01",
+        "FIRST_NAME": "Νησίδα Αρμάθια Κάσου",
+        "FIRST_REGION_UNIT": "ΚΑΡΠΑΘΟΥ",
+        "FIRST_OTA": "ΚΑΣΟΥ",
+        "FIRST_FOREAS": "ΕΦΑ Δωδεκανήσου",
+        "FIRST_PREHISTORY_CLASSIC_ROMAN": 1,
+        "FIRST_BYZANTINE_METABYZANTINE": 0,
+        "FIRST_NEW_AGE": 0,
+        "ORIG_FID": 4
+      },
+      "geometry": {
+        "x": 2990133.14,
+        "y": 4223517.56
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 5,
+        "ID": 174109,
+        "FIRST_ID": 174109,
+        "FIRST_OPSCODE": "SPAYXQA8A01",
+        "FIRST_NAME": "Καστέλλι Κισσάμου, Χανιά",
+        "FIRST_REGION_UNIT": "ΧΑΝΙΩΝ",
+        "FIRST_OTA": "ΚΙΣΣΑΜΟΥ",
+        "FIRST_FOREAS": "ΕΦΑ Χανίων",
+        "FIRST_PREHISTORY_CLASSIC_ROMAN": 1,
+        "FIRST_BYZANTINE_METABYZANTINE": 0,
+        "FIRST_NEW_AGE": 1,
+        "ORIG_FID": 5
+      },
+      "geometry": {
+        "x": 2633096.8,
+        "y": 4231296.84
+      }
+    }
+  ]
+}

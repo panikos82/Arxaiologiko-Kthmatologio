@@ -1,0 +1,3252 @@
+{
+  "displayFieldName": "NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "ID": "ID",
+    "OPSCODE": "OPSCODE",
+    "NAME": "NAME",
+    "REGION_UNIT": "REGION_UNIT",
+    "OTA": "OTA",
+    "FOREAS": "FOREAS",
+    "OBJECTID_1": "OBJECTID_1",
+    "GLOBALID": "GLOBALID",
+    "PREHISTORY_CLASSIC_ROMAN": "PREHISTORY_CLASSIC_ROMAN",
+    "BYZANTINE_METABYZANTINE": "BYZANTINE_METABYZANTINE",
+    "NEW_AGE": "NEW_AGE"
+  },
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "ID",
+      "type": "esriFieldTypeDouble",
+      "alias": "ID"
+    },
+    {
+      "name": "OPSCODE",
+      "type": "esriFieldTypeString",
+      "alias": "OPSCODE",
+      "length": 255
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "length": 1000
+    },
+    {
+      "name": "REGION_UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_UNIT",
+      "length": 200
+    },
+    {
+      "name": "OTA",
+      "type": "esriFieldTypeString",
+      "alias": "OTA",
+      "length": 200
+    },
+    {
+      "name": "FOREAS",
+      "type": "esriFieldTypeString",
+      "alias": "FOREAS",
+      "length": 4000
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeDouble",
+      "alias": "OBJECTID_1"
+    },
+    {
+      "name": "GLOBALID",
+      "type": "esriFieldTypeString",
+      "alias": "GLOBALID",
+      "length": 38
+    },
+    {
+      "name": "PREHISTORY_CLASSIC_ROMAN",
+      "type": "esriFieldTypeDouble",
+      "alias": "PREHISTORY_CLASSIC_ROMAN"
+    },
+    {
+      "name": "BYZANTINE_METABYZANTINE",
+      "type": "esriFieldTypeDouble",
+      "alias": "BYZANTINE_METABYZANTINE"
+    },
+    {
+      "name": "NEW_AGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "NEW_AGE"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 1,
+        "ID": 167200,
+        "OPSCODE": "SPA11QL2H01",
+        "NAME": "Χώρα (Ιστορικός Τόπος), Αμοργός",
+        "REGION_UNIT": "ΝΑΞΟΥ",
+        "OTA": "ΑΜΟΡΓΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{118D3F7B-2517-48AE-8F2D-3AD6B9FAC150}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2883037.97,
+        "y": 4415709.58
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 2,
+        "ID": 168400,
+        "OPSCODE": "SPAQPF67201",
+        "NAME": "Οικισμός Μουρέσιο, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2D9B44B6-DC1D-4538-AADA-29404CE809D6}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2578503.55,
+        "y": 4779413.38
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 3,
+        "ID": 174100,
+        "OPSCODE": "SPAAQ2GSL01",
+        "NAME": "Κοιμητήριο Άγιου Παντελεήμονα, Μυτιλήνη, Λέσβος",
+        "REGION_UNIT": "ΛΕΣΒΟΥ",
+        "OTA": "ΛΕΣΒΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Βορείου Αιγαίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{597F0C5D-4E68-4695-BF89-9D58F024C057}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2955197.73,
+        "y": 4736371.1
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 4,
+        "ID": 165044,
+        "OPSCODE": "SPA32GBID01",
+        "NAME": "Οικισμός Πολύγυρος, Χαλκιδική",
+        "REGION_UNIT": "ΧΑΛΚΙΔΙΚΗΣ",
+        "OTA": "ΠΟΛΥΓΥΡΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κεντρικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B2C503E2-00EB-4257-8745-86418D4BE0B7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2609655.93,
+        "y": 4920940.85
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 5,
+        "ID": 165051,
+        "OPSCODE": "SPAX2IR1U01",
+        "NAME": "Χερσόνησος Βλαχερνών, Πάργα, Πρέβεζα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΑΡΓΑΣ",
+        "FOREAS": "ΕΦΑ Πρέβεζας,ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{669D09E6-900A-4A19-9717-A3DB3C61809C}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2269554.9,
+        "y": 4761706.83
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 6,
+        "ID": 165052,
+        "OPSCODE": "SPA79UWZ001",
+        "NAME": "Νησίδες, Πάργα, Πρέβεζα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΑΡΓΑΣ",
+        "FOREAS": "ΕΦΑ Πρέβεζας,ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{069FD3C4-8F32-4B8E-BB14-39D596BA721A}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2271135.38,
+        "y": 4762071.06
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 7,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΡΕΒΕΖΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BF1F428C-9424-40F7-AED6-477BEF4843DB}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2294044.85,
+        "y": 4768511.08
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 8,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΡΕΒΕΖΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FA4A228E-47BA-47D8-83D5-7F5489082F15}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2288535.48,
+        "y": 4768896.76
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 9,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΡΕΒΕΖΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{944083B5-0F25-4CBA-928D-96508016DAE3}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2280657.31,
+        "y": 4754715.12
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 10,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΘΕΣΠΡΩΤΙΑΣ",
+        "OTA": "ΗΓΟΥΜΕΝΙΤΣΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BF1F428C-9424-40F7-AED6-477BEF4843DB}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2294044.85,
+        "y": 4768511.08
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 11,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΘΕΣΠΡΩΤΙΑΣ",
+        "OTA": "ΗΓΟΥΜΕΝΙΤΣΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FA4A228E-47BA-47D8-83D5-7F5489082F15}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2288535.48,
+        "y": 4768896.76
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 12,
+        "ID": 165058,
+        "OPSCODE": "SPAV62IQ601",
+        "NAME": "Ποταμός Αχέροντας και παραπόταμοι Κωκυτός και Βουβοπόταμος, Πρέβεζα",
+        "REGION_UNIT": "ΘΕΣΠΡΩΤΙΑΣ",
+        "OTA": "ΗΓΟΥΜΕΝΙΤΣΗΣ",
+        "FOREAS": "ΕΦΑ Θεσπρωτίας,ΕΦΑ Πρέβεζας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{944083B5-0F25-4CBA-928D-96508016DAE3}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2280657.31,
+        "y": 4754715.12
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 13,
+        "ID": 165061,
+        "OPSCODE": "SPAS1MKYQ01",
+        "NAME": "Πόλη Γυθείου, Λακωνία",
+        "REGION_UNIT": "ΛΑΚΩΝΙΑΣ",
+        "OTA": "ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{0D241987-CBE8-46FC-9463-5593D86C1508}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2511825.31,
+        "y": 4406038.46
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 14,
+        "ID": 165070,
+        "OPSCODE": "SPA09F36601",
+        "NAME": "Χώρα, Φολέγανδρος",
+        "REGION_UNIT": "ΘΗΡΑΣ",
+        "OTA": "ΦΟΛΕΓΑΝΔΡΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4B942E6F-5C4E-47D6-BE21-FA04F2A070A9}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2774152.3,
+        "y": 4387486.23
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 15,
+        "ID": 165084,
+        "OPSCODE": "SPA2JNM2V01",
+        "NAME": "Παναγία, Θάσος",
+        "REGION_UNIT": "ΘΑΣΟΥ",
+        "OTA": "ΘΑΣΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Ανατολικής Μακεδονίας και Θράκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{75B421E4-3E62-4711-86C0-D8154FC5EDE0}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2752727.11,
+        "y": 4972672.26
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 16,
+        "ID": 165092,
+        "OPSCODE": "SPA66LAXR01",
+        "NAME": "Οικισμός Κορυσχάδες, Ευρυτανία",
+        "REGION_UNIT": "ΕΥΡΥΤΑΝΙΑΣ",
+        "OTA": "ΚΑΡΠΕΝΗΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{31A16736-CBB7-4D33-8FB8-12BF729E6F76}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2422348.52,
+        "y": 4707728.6
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 17,
+        "ID": 165101,
+        "OPSCODE": "SPAQP77OE01",
+        "NAME": "Oικισμός Παντελίου - Πλατάνου, Αγία Μαρίνα, Λέρος",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΛΕΡΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{EFD14672-C031-4EE0-A6FD-2B363F812DAE}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2989731.76,
+        "y": 4460603.38
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 18,
+        "ID": 165102,
+        "OPSCODE": "SPAT97QQ201",
+        "NAME": "Νήσος Πάτμος",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΠΑΤΜΟΥ",
+        "FOREAS": "ΕΦΑ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7A3E0EEB-9BA6-4089-BFAF-6B1DD22F76E8}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2955391.08,
+        "y": 4485255
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 19,
+        "ID": 165104,
+        "OPSCODE": "SPAHCR99601",
+        "NAME": "Σπήλαιο, Γρεβενά",
+        "REGION_UNIT": "ΓΡΕΒΕΝΩΝ",
+        "OTA": "ΓΡΕΒΕΝΩΝ",
+        "FOREAS": "ΕΦΑ Γρεβενών",
+        "OBJECTID_1": null,
+        "GLOBALID": "{44CB210D-FFF2-4E4D-A3D4-2338C3A27817}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2369311.25,
+        "y": 4866585.71
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 20,
+        "ID": 165115,
+        "OPSCODE": "SPAG4TFU601",
+        "NAME": "Οικισμός και Φρούριο Μυλοποτάμου, Κύθηρα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΚΥΘΗΡΩΝ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E8590186-A28C-4198-81E6-D5A6EE1B5AA4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2553586.4,
+        "y": 4334117.98
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 21,
+        "ID": 165116,
+        "OPSCODE": "SPA5J6MBA01",
+        "NAME": "Αγγλικό Νεκροταφείο, Χώρα, Κύθηρα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΚΥΘΗΡΩΝ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A851ED36-CE0E-48DC-B941-55E1E91598E7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2558887.04,
+        "y": 4320900.02
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 22,
+        "ID": 165133,
+        "OPSCODE": "SPAWM4GQ101",
+        "NAME": "Οικισμός Στεμνίτσα, Αρκαδία",
+        "REGION_UNIT": "ΑΡΚΑΔΙΑΣ",
+        "OTA": "ΓΟΡΤΥΝΙΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E554877D-4D62-479E-825E-9C48CF1841B8}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2458035.15,
+        "y": 4516719.28
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 23,
+        "ID": 165145,
+        "OPSCODE": "SPA35S2GE01",
+        "NAME": "Όρος Βαράσοβα, Αιτωλοακαρνανία",
+        "REGION_UNIT": "ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+        "OTA": "ΝΑΥΠΑΚΤΙΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A2EE0241-2D74-4EBF-A5B2-9555923DB33A}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2403583.18,
+        "y": 4631199.53
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 24,
+        "ID": 165151,
+        "OPSCODE": "SPA6AZOYI01",
+        "NAME": "Νησίδα Κλείσοβα, λιμνοθάλασσα Μεσολογγίου, Αιτωλοακαρνανία",
+        "REGION_UNIT": "ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+        "OTA": "ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{DC12D07C-5BBE-4C5F-A057-052C8749597B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2386221.67,
+        "y": 4628855.55
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 25,
+        "ID": 165152,
+        "OPSCODE": "SPA0C5G4U01",
+        "NAME": "Στενωπός Κλεισούρας Αιτωλικού, Αιτωλοακαρνανία",
+        "REGION_UNIT": "ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+        "OTA": "ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D7DD1201-F85F-4C21-99C8-F3F9CF8EFDBE}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2379883.36,
+        "y": 4650751.78
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 26,
+        "ID": 165153,
+        "OPSCODE": "SPAOBGV7J01",
+        "NAME": "Βέρβενα Κυνουρίας, Αρκαδία",
+        "REGION_UNIT": "ΑΡΚΑΔΙΑΣ",
+        "OTA": "ΒΟΡΕΙΑΣ ΚΥΝΟΥΡΙΑΣ",
+        "FOREAS": "ΕΦΑ Αρκαδίας,ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{DB1A6185-D56E-413F-99B9-EF03FEE81167}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2500719.26,
+        "y": 4491049.58
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 27,
+        "ID": 165155,
+        "OPSCODE": "SPAZO2GMW01",
+        "NAME": "Λίμνη Παμβώτιδα, Ιωάννινα",
+        "REGION_UNIT": "ΙΩΑΝΝΙΝΩΝ",
+        "OTA": "ΙΩΑΝΝΙΤΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{037A7C2A-B17C-4AB8-8593-2B177747316E}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2321668,
+        "y": 4818359.18
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 28,
+        "ID": 165155,
+        "OPSCODE": "SPAZO2GMW01",
+        "NAME": "Λίμνη Παμβώτιδα, Ιωάννινα",
+        "REGION_UNIT": "ΙΩΑΝΝΙΝΩΝ",
+        "OTA": "ΙΩΑΝΝΙΤΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{17BE31D5-EA8B-480A-BA35-D96BFB8D2780}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2322016.43,
+        "y": 4817575.34
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 29,
+        "ID": 166008,
+        "OPSCODE": "SPA5OZWIC01",
+        "NAME": "Οικισμός Εμπορειού, Θήρα",
+        "REGION_UNIT": "ΘΗΡΑΣ",
+        "OTA": "ΘΗΡΑΣ",
+        "FOREAS": "ΕΦΑ Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4EED2196-D51F-4BC9-BD14-D0BD4CF2100E}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2832504.04,
+        "y": 4349617
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 30,
+        "ID": 166497,
+        "OPSCODE": "SPAR39C3901",
+        "NAME": "Φρουριακός περίβολος, ύψωμα Τσεπέλ Καγιά, Έβρος",
+        "REGION_UNIT": "ΕΒΡΟΥ",
+        "OTA": "ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Ανατολικής Μακεδονίας και Θράκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{1B34221E-4DEF-45C3-9D06-468749F9B46B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2871225.37,
+        "y": 5008690.49
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 31,
+        "ID": 166527,
+        "OPSCODE": "SPA90H23O01",
+        "NAME": "Οικισμός Όλυμπος, Κάρπαθος",
+        "REGION_UNIT": "ΚΑΡΠΑΘΟΥ",
+        "OTA": "ΚΑΡΠΑΘΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{19C02584-3C3A-43BE-A4FD-011C11F2E1AC}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 3024935.38,
+        "y": 4264948.17
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 32,
+        "ID": 166590,
+        "OPSCODE": "SPA1TRS6001",
+        "NAME": "Λόφος Αγίου Γεωργίου, Κερατσίνι, Πειραιάς",
+        "REGION_UNIT": "ΠΕΙΡΑΙΩΣ",
+        "OTA": "ΚΕΡΑΤΣΙΝΙΟΥ - ΔΡΑΠΕΤΣΩΝΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{869514A3-3452-4803-BB0F-050EE1BA6E07}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2629280.23,
+        "y": 4574043.44
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 33,
+        "ID": 166915,
+        "OPSCODE": "SPAKLK3R601",
+        "NAME": "Οικισμός Αγία Μαρίνα, Λέρος",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΛΕΡΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FF30E2F2-0FA8-4069-9DF9-CD837FFAFB42}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2989413.45,
+        "y": 4460864.29
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 34,
+        "ID": 167122,
+        "OPSCODE": "SPAARY33901",
+        "NAME": "Οικισμός Δημητσάνας, Αρκαδία",
+        "REGION_UNIT": "ΑΡΚΑΔΙΑΣ",
+        "OTA": "ΓΟΡΤΥΝΙΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B63AC4AD-632C-4A44-974B-D8A8F0E0F367}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2453611.65,
+        "y": 4522344.4
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 35,
+        "ID": 167126,
+        "OPSCODE": "SPA2TWC1B01",
+        "NAME": "Οικισμός Καρίταινα, Αρκαδία",
+        "REGION_UNIT": "ΑΡΚΑΔΙΑΣ",
+        "OTA": "ΜΕΓΑΛΟΠΟΛΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A907FEF2-5A24-4EA9-BB2D-A51A1792667C}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2453726.35,
+        "y": 4506922.03
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 36,
+        "ID": 167168,
+        "OPSCODE": "SPA6U6HY701",
+        "NAME": "Όρος Πήλιο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A4418591-541D-4D9D-844A-44057AD7022B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2582836.01,
+        "y": 4763868.49
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 37,
+        "ID": 167189,
+        "OPSCODE": "SPARTMCYZ01",
+        "NAME": "Οικία Εμμανουήλ Παππά, Σέρρες",
+        "REGION_UNIT": "ΣΕΡΡΩΝ",
+        "OTA": "ΣΕΡΡΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Κεντρικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4726B3CB-D53E-4F56-B599-77891B1A0C51}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2619754.79,
+        "y": 5025283.81
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 38,
+        "ID": 167215,
+        "OPSCODE": "SPA4347JS01",
+        "NAME": "Ελαιόκτημα Μουσείου Στρατή Ελευθεριάδη Teriade, Βαρειά, Λέσβος",
+        "REGION_UNIT": "ΛΕΣΒΟΥ",
+        "OTA": "ΛΕΣΒΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Βορείου Αιγαίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{99C8F8C5-C88F-48D1-AF25-08A5A52E0918}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2958356.57,
+        "y": 4732450.27
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 39,
+        "ID": 167216,
+        "OPSCODE": "SPAAM0KT001",
+        "NAME": "Οικισμός Καστανίτσα, Αρκαδία",
+        "REGION_UNIT": "ΑΡΚΑΔΙΑΣ",
+        "OTA": "ΒΟΡΕΙΑΣ ΚΥΝΟΥΡΙΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{70738A92-9239-48A4-A6DE-A6FCFF17AB5C}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2521368,
+        "y": 4475954.45
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 40,
+        "ID": 167222,
+        "OPSCODE": "SPAJNHNHW01",
+        "NAME": "Οικισμός Τρίκερι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A8884428-B5F6-44BA-BFD9-2F941E0CE268}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2568861,
+        "y": 4735839.48
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 41,
+        "ID": 167224,
+        "OPSCODE": "SPAZSAKIJ01",
+        "NAME": "Κεντρική πλατεία, Οικισμός Βυζίτσα, Πήλιο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E9123496-2D00-4AC2-8C9C-68E665582079}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575077.19,
+        "y": 4769516.86
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 42,
+        "ID": 167225,
+        "OPSCODE": "SPA3A2KCA01",
+        "NAME": "Οικισμός Σκοπέλου, Σκόπελος",
+        "REGION_UNIT": "ΣΠΟΡΑΔΩΝ",
+        "OTA": "ΣΚΟΠΕΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2113105F-2397-492E-8C53-7DF958155779}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2641295.19,
+        "y": 4739156.76
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 43,
+        "ID": 167226,
+        "OPSCODE": "SPADSZ9WM01",
+        "NAME": "Ταμπούρια Μανιακίου, Μεσσηνία",
+        "REGION_UNIT": "ΜΕΣΣΗΝΙΑΣ",
+        "OTA": "ΠΥΛΟΥ-ΝΕΣΤΟΡΟΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{102CBC79-8B26-46DD-AD42-E7ADD1340178}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2423747.98,
+        "y": 4449739.39
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 44,
+        "ID": 167228,
+        "OPSCODE": "SPAWPA2EJ01",
+        "NAME": "Παλαιά πόλη Ξάνθης",
+        "REGION_UNIT": "ΞΑΝΘΗΣ",
+        "OTA": "ΞΑΝΘΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Ανατολικής Μακεδονίας και Θράκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BAB6120B-605A-4E1C-B341-CF1EC5DFEB89}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2770374.54,
+        "y": 5033487.97
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 45,
+        "ID": 167231,
+        "OPSCODE": "SPAA8EWM201",
+        "NAME": "Λόφος Aγίου Aθανασίου και οικία Aντωνιάδου, Πάργα",
+        "REGION_UNIT": "ΠΡΕΒΕΖΑΣ",
+        "OTA": "ΠΑΡΓΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{587E08A0-1985-470A-86FB-13FD6AD5548A}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2271580.3,
+        "y": 4762170.62
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 46,
+        "ID": 167232,
+        "OPSCODE": "SPAZVBTOS01",
+        "NAME": "Οικισμός Μαρώνειας, Ροδόπη",
+        "REGION_UNIT": "ΡΟΔΟΠΗΣ",
+        "OTA": "ΜΑΡΩΝΕΙΑΣ-ΣΑΠΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Ανατολικής Μακεδονίας και Θράκης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2536E2CE-BDDB-48DB-B5F1-0AD4E6DFA986}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2840784.15,
+        "y": 4998622.95
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 47,
+        "ID": 167236,
+        "OPSCODE": "SPA7A299V01",
+        "NAME": "Οικισμός Μαυρικιανό, Λασίθι",
+        "REGION_UNIT": "ΛΑΣΙΘΙΟΥ",
+        "OTA": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{980F1A84-28AF-4938-A577-82AFCD397DC4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2863310.77,
+        "y": 4200523.84
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 48,
+        "ID": 167326,
+        "OPSCODE": "SPARZ3MVK01",
+        "NAME": "Οικισμός Γαβαλοχώρι, Χανιά ",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΑΠΟΚΟΡΩΝΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης,ΥΠΕΚΑ",
+        "OBJECTID_1": null,
+        "GLOBALID": "{66A7A203-130C-4E68-8C58-02A5223F2CE1}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2695187.42,
+        "y": 4221756.99
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 49,
+        "ID": 167351,
+        "OPSCODE": "SPA63GZFO01",
+        "NAME": "Φαράγγι Νίμπρου (Ίμπρου), Σφακιά, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΣΦΑΚΙΩΝ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{710FBB1D-B63D-4362-B85B-F6C5C8840971}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2688430.65,
+        "y": 4194147.84
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 50,
+        "ID": 167365,
+        "OPSCODE": "SPA6JQZ5R01",
+        "NAME": "Νεκροταφείο και τόπος εκτέλεσης, Κερατίδι Δαμάστας, Ηράκλειο",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΜΑΛΕΒΙΖΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8011AA26-C872-4773-B404-7F59E474CE55}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2776536.12,
+        "y": 4211058.87
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 51,
+        "ID": 167366,
+        "OPSCODE": "SPAKACF7D01",
+        "NAME": "Οικισμός Βώροι Τυμπακίου",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΦΑΙΣΤΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{9F692ABC-6947-4E9E-92AE-788B3B5F9D75}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2762149.38,
+        "y": 4172970.01
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 52,
+        "ID": 167373,
+        "OPSCODE": "SPA1YWTTL01",
+        "NAME": "Ελαφονήσι, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E41192F3-A9D6-41C8-AA91-4196636A0129}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2620634.81,
+        "y": 4200851.77
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 53,
+        "ID": 167373,
+        "OPSCODE": "SPA1YWTTL01",
+        "NAME": "Ελαφονήσι, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FFC39AE0-931F-48FE-AF72-78B0C4D8D529}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2619700.25,
+        "y": 4200647.16
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 54,
+        "ID": 167381,
+        "OPSCODE": "SPABVED5S01",
+        "NAME": "Φαράγγι Σαμαριάς, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΣΦΑΚΙΩΝ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D0CC828F-ADFF-45FF-B6DF-C3CD0D46C369}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2666956.02,
+        "y": 4203884.01
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 55,
+        "ID": 167470,
+        "OPSCODE": "SPAOZ0SWE01",
+        "NAME": "Κοιλάδα Θερίσου, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΧΑΝΙΩΝ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B15E27B4-717E-4776-AC78-EA593E25D122}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2669934.99,
+        "y": 4219097.67
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 56,
+        "ID": 167515,
+        "OPSCODE": "SPA455LHC01",
+        "NAME": "Πρώην Βασιλικό Κτήμα Τατοΐου, Αττική",
+        "REGION_UNIT": "ΑΝΑΤΟΛΙΚΗΣ ΑΤΤΙΚΗΣ",
+        "OTA": "ΑΧΑΡΝΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{737EFC78-C22A-4F31-8287-2078ED6B9BE7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2648651.87,
+        "y": 4601893.72
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 57,
+        "ID": 167516,
+        "OPSCODE": "SPAF04ZNL01",
+        "NAME": "Βαθύ, Ιθάκη",
+        "REGION_UNIT": "ΙΘΑΚΗΣ",
+        "OTA": "ΙΘΑΚΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8652E78D-1D0D-43D9-85FA-B244ACE07FAB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2306547.98,
+        "y": 4630999.97
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 58,
+        "ID": 167550,
+        "OPSCODE": "SPAMXX1HR01",
+        "NAME": "Οικισμός Πύλη, Τρίκαλα",
+        "REGION_UNIT": "ΤΡΙΚΑΛΩΝ",
+        "OTA": "ΤΡΙΚΚΑΙΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{5972869E-E8D1-401A-80A8-508F5C96D6EB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2406702.73,
+        "y": 4787538.05
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 59,
+        "ID": 167551,
+        "OPSCODE": "SPAOJA62V01",
+        "NAME": "Οικόπεδο οικίας Λευτέρη και Ηλέκτρας Αποστόλου, Νέο Ηράκλειο",
+        "REGION_UNIT": "ΒΟΡΕΙΟΥ ΤΟΜΕΑ ΑΘΗΝΩΝ",
+        "OTA": "ΗΡΑΚΛΕΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{29D8B222-8A6B-49B7-A51C-4DF275D5C46B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2645241.91,
+        "y": 4586282.73
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 60,
+        "ID": 167553,
+        "OPSCODE": "SPA5JV7D201",
+        "NAME": "Οροπέδιο Ομαλού, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΠΛΑΤΑΝΙΑ",
+        "FOREAS": "ΕΦΑ Χανίων,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{31D456B4-346A-46F2-BA82-6C826F271D55}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2660351.09,
+        "y": 4209169.52
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 61,
+        "ID": 167565,
+        "OPSCODE": "SPAFUQK3H01",
+        "NAME": "Μεγάλο Λειβάδι, Σέριφος",
+        "REGION_UNIT": "ΜΗΛΟΥ",
+        "OTA": "ΣΕΡΙΦΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{89033B94-A008-46CA-97B4-FC4104D55380}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2719802.59,
+        "y": 4458725.47
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 62,
+        "ID": 167577,
+        "OPSCODE": "SPAIZ0ZKN01",
+        "NAME": "Ναύπακτος, Αιτωλοακαρνανία",
+        "REGION_UNIT": "ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+        "OTA": "ΝΑΥΠΑΚΤΙΑΣ",
+        "FOREAS": "ΕΦΑ Αιτωλοακαρνανίας και Λευκάδος,ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{080D1190-BEE5-4372-BBAC-6B6D0CCFF6C4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2430906.01,
+        "y": 4635331.02
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 63,
+        "ID": 167588,
+        "OPSCODE": "SPA90MX2701",
+        "NAME": "Πύλος, Μεσσηνία",
+        "REGION_UNIT": "ΜΕΣΣΗΝΙΑΣ",
+        "OTA": "ΠΥΛΟΥ-ΝΕΣΤΟΡΟΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{59DDFBB4-3370-447C-A4DA-0A34FEA5E76F}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2415250.17,
+        "y": 4426942.48
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 64,
+        "ID": 167614,
+        "OPSCODE": "SPAR84O0701",
+        "NAME": "Χώρος Α΄ Εθνοσυνέλευσης, Νέα Επίδαυρος (Πιάδα), Αργολίδα",
+        "REGION_UNIT": "ΑΡΓΟΛΙΔΑΣ",
+        "OTA": "ΝΑΥΠΛΙΕΩΝ",
+        "FOREAS": "ΕΦΑ Αργολίδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{C84A1D90-CDE4-44BC-B73C-A3EB0875176A}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2574239.13,
+        "y": 4534069.89
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 65,
+        "ID": 167656,
+        "OPSCODE": "SPA0K84LC01",
+        "NAME": "Κεντρική πλατεία, Οικισμός Δράκεια, Πήλιο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{5EFAD14E-9643-4F13-AF37-9A9EAD91CA18}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2565670.65,
+        "y": 4775598.39
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 66,
+        "ID": 167659,
+        "OPSCODE": "SPAVLUXMN01",
+        "NAME": "Οικισμός Βυζίτσα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{554828F5-8727-40DF-9343-AAD7726365D2}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575321.98,
+        "y": 4769467.17
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 67,
+        "ID": 167660,
+        "OPSCODE": "SPARIUULF01",
+        "NAME": "Οικισμός Τσαγκαράδα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{71AE6C38-9E64-43B2-8791-C9CA84ED8C5D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2580056.3,
+        "y": 4776833.78
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 68,
+        "ID": 167676,
+        "OPSCODE": "SPAHN5NTN01",
+        "NAME": "Οικισμός Αμπελάκια, Λάρισα",
+        "REGION_UNIT": "ΛΑΡΙΣΑΣ",
+        "OTA": "ΤΕΜΠΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4B29C867-09C8-45AA-BC67-53DBFABD1611}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2510960.89,
+        "y": 4844651.97
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 69,
+        "ID": 167696,
+        "OPSCODE": "SPA4HVKBQ01",
+        "NAME": "Παραλιακή οδός, Χώρα, Νάξος",
+        "REGION_UNIT": "ΝΑΞΟΥ",
+        "OTA": "ΝΑΞΟΥ & ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F898212F-D314-4010-A03F-C66746D9887B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2824851.98,
+        "y": 4453695.56
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 70,
+        "ID": 167704,
+        "OPSCODE": "SPAHAELDY01",
+        "NAME": "Μεθώνη, Μεσσηνία",
+        "REGION_UNIT": "ΜΕΣΣΗΝΙΑΣ",
+        "OTA": "ΠΥΛΟΥ-ΝΕΣΤΟΡΟΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{ACA9CEB3-066F-43E6-A6D4-78E590B8D806}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2416240.59,
+        "y": 4414118.03
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 71,
+        "ID": 167716,
+        "OPSCODE": "SPAXQ8PMZ01",
+        "NAME": "Οικισμός Αρναίας, Χαλκιδική",
+        "REGION_UNIT": "ΧΑΛΚΙΔΙΚΗΣ",
+        "OTA": "ΑΡΙΣΤΟΤΕΛΗ",
+        "FOREAS": "ΥΝΜΤΕ Κεντρικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A8357302-B51D-441D-BB0B-B01A84504277}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2626511.14,
+        "y": 4936978.18
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 72,
+        "ID": 167717,
+        "OPSCODE": "SPAV42ECT01",
+        "NAME": "Παλαιός Οικισμός Νικήτη, Χαλκιδική",
+        "REGION_UNIT": "ΧΑΛΚΙΔΙΚΗΣ",
+        "OTA": "ΣΙΘΩΝΙΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Κεντρικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{36778E22-FDB9-4578-88BE-C599315C7CCB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2635265.06,
+        "y": 4899577.29
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 73,
+        "ID": 167720,
+        "OPSCODE": "SPA33GW1001",
+        "NAME": "Οικισμός Ασφένδι, Κως",
+        "REGION_UNIT": "ΚΩ",
+        "OTA": "ΚΩ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D0A68EFE-DF91-4559-AC1B-C522D4109238}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 3029060.78,
+        "y": 4418423.99
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 74,
+        "ID": 167839,
+        "OPSCODE": "SPAYRX6AH01",
+        "NAME": "Οικισμός Μεγάλο Πάπιγκο, Ζαγόρι, Ιωάννινα",
+        "REGION_UNIT": "ΙΩΑΝΝΙΝΩΝ",
+        "OTA": "ΖΑΓΟΡΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{87957B1B-7F19-4E6E-A87D-BED86725DF6A}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2306392.3,
+        "y": 4861392.45
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 75,
+        "ID": 167910,
+        "OPSCODE": "SPAUCA8TQ01",
+        "NAME": "Οικισμός Λίθινες, Λασίθι",
+        "REGION_UNIT": "ΛΑΣΙΘΙΟΥ",
+        "OTA": "ΙΕΡΑΠΕΤΡΑΣ",
+        "FOREAS": "ΕΦΑ Λασιθίου,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2BDB9C22-364F-4F69-BB99-C01D877907F0}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2899417.25,
+        "y": 4174087.96
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 76,
+        "ID": 167913,
+        "OPSCODE": "SPA02TMST01",
+        "NAME": "Οικισμός Αγόροι, Νεάπολη, Λασίθι",
+        "REGION_UNIT": "ΛΑΣΙΘΙΟΥ",
+        "OTA": "ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ",
+        "FOREAS": "ΕΦΑ Λασιθίου,ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{014A20E7-7E5B-40F2-83C9-EDAC5E32FB75}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2848311.59,
+        "y": 4204552.24
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 77,
+        "ID": 167925,
+        "OPSCODE": "SPAUV0CYQ01",
+        "NAME": "Οικισμός Κοσκινού, Ρόδος",
+        "REGION_UNIT": "ΡΟΔΟΥ",
+        "OTA": "ΡΟΔΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F5B32929-9D5F-4A1C-B16D-794D2BF53887}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 3140673.63,
+        "y": 4353902.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 78,
+        "ID": 167934,
+        "OPSCODE": "SPAN099JZ01",
+        "NAME": "Οικισμός Βαθύπετρο, Ηράκλειο",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΑΡΧΑΝΩΝ - ΑΣΤΕΡΟΥΣΙΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BFD5DAE9-E23E-41AA-B341-F1BDDBAE294F}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2800585.59,
+        "y": 4191821.59
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 79,
+        "ID": 168005,
+        "OPSCODE": "SPA0BA4GG01",
+        "NAME": "Σιάτιστα, Κοζάνη",
+        "REGION_UNIT": "ΚΟΖΑΝΗΣ",
+        "OTA": "ΒΟΪΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{90707011-B610-48B8-B6DA-F293A0812020}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2399176.63,
+        "y": 4903595.57
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 80,
+        "ID": 168092,
+        "OPSCODE": "SPAJJYCWT01",
+        "NAME": "Οικισμός Μικρό Καμίνι, Ύδρα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΥΔΡΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{08B80844-B593-4DE2-B4C8-8F2672AAEDE7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2611054.35,
+        "y": 4487518.21
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 81,
+        "ID": 168093,
+        "OPSCODE": "SPAIW4IGE01",
+        "NAME": "Οικισμός Μεγάλο Καμίνι, Ύδρα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΥΔΡΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F0F0B630-63C8-4220-A4AA-FDB5A62DB9B6}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2611267.29,
+        "y": 4487653.04
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 82,
+        "ID": 168095,
+        "OPSCODE": "SPA4WLZZO01",
+        "NAME": "Βάθεια Μάνης, Λακωνία",
+        "REGION_UNIT": "ΛΑΚΩΝΙΑΣ",
+        "OTA": "ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{62983A38-E390-4A0A-AF8D-7875C5F137CA}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2500930.23,
+        "y": 4363199.29
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 83,
+        "ID": 168096,
+        "OPSCODE": "SPAT5SGP601",
+        "NAME": "Οικισμός Kίττα (Κοίτα) Μάνης, Λακωνία",
+        "REGION_UNIT": "ΛΑΚΩΝΙΑΣ",
+        "OTA": "ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{93F0B10E-AAFB-4805-8D68-DBD0F2657FC4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2493786.86,
+        "y": 4371510.57
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 84,
+        "ID": 168097,
+        "OPSCODE": "SPA2MK0CX01",
+        "NAME": "Οικισμός Μίνα Μάνης, Λακωνία",
+        "REGION_UNIT": "ΛΑΚΩΝΙΑΣ",
+        "OTA": "ΑΝΑΤΟΛΙΚΗΣ ΜΑΝΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{A6C12ABD-AE83-428C-9E99-F11F2FA02765}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2495385.4,
+        "y": 4376044.83
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 85,
+        "ID": 168099,
+        "OPSCODE": "SPA5TKCH501",
+        "NAME": "Οικισμός Φοινίκι Φιλιατών, Θεσπρωτία",
+        "REGION_UNIT": "ΘΕΣΠΡΩΤΙΑΣ",
+        "OTA": "ΦΙΛΙΑΤΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{221B49DA-C9F2-46F6-B213-262F9AB8ADEB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2263900.24,
+        "y": 4810170.21
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 86,
+        "ID": 168114,
+        "OPSCODE": "SPAMXEX3Y01",
+        "NAME": "Οικισμός και επίνειο, Σκύρος",
+        "REGION_UNIT": "ΕΥΒΟΙΑΣ",
+        "OTA": "ΣΚΥΡΟΥ",
+        "FOREAS": "ΕΦΑ Ευβοίας,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{45AA8D8F-DC5D-41F2-8930-8676591ACF85}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2734555.66,
+        "y": 4708227.44
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 87,
+        "ID": 168144,
+        "OPSCODE": "SPAZI9YI001",
+        "NAME": "Κορώνη, Μεσσηνία",
+        "REGION_UNIT": "ΜΕΣΣΗΝΙΑΣ",
+        "OTA": "ΠΥΛΟΥ-ΝΕΣΤΟΡΟΣ",
+        "FOREAS": "ΕΦΑ Μεσσηνίας,ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{C79D49E0-ADF9-4CFE-9257-F441DD5212A0}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2444340.33,
+        "y": 4410709.91
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 88,
+        "ID": 168147,
+        "OPSCODE": "SPAMTCE4H01",
+        "NAME": "Οικισμός Αγίου Γεωργίου, Καρδίτσα",
+        "REGION_UNIT": "ΚΑΡΔΙΤΣΑΣ",
+        "OTA": "ΚΑΡΔΙΤΣΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{AA160912-E392-4708-A054-7CB7B97CE207}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2430694.95,
+        "y": 4764194.73
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 89,
+        "ID": 168160,
+        "OPSCODE": "SPA4ZIJN201",
+        "NAME": "Ορυχείο σμυρίδας, Μουτσούνα, Νάξος",
+        "REGION_UNIT": "ΝΑΞΟΥ",
+        "OTA": "ΝΑΞΟΥ & ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{183D8D5C-46BD-4CF8-94D6-8254C74A64E2}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2845675.62,
+        "y": 4456951.64
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 90,
+        "ID": 168162,
+        "OPSCODE": "SPAPBUFIK01",
+        "NAME": "Ορυχείο σμυρίδας, Απέραθος, Νάξος",
+        "REGION_UNIT": "ΝΑΞΟΥ",
+        "OTA": "ΝΑΞΟΥ & ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4020818D-1643-4B9D-8F1A-751C7956F2F9}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2845603.62,
+        "y": 4451725.43
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 91,
+        "ID": 168170,
+        "OPSCODE": "SPAP0ZPOS01",
+        "NAME": "Οικισμός Γροίκος, Πάτμος",
+        "REGION_UNIT": "ΚΑΛΥΜΝΟΥ",
+        "OTA": "ΠΑΤΜΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δωδεκανήσου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2F0ED248-E841-4FF3-815E-EFAC7531A9D3}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2956888.14,
+        "y": 4481692.86
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 92,
+        "ID": 168184,
+        "OPSCODE": "SPA09KW2001",
+        "NAME": "Χώρα, Ίος",
+        "REGION_UNIT": "ΘΗΡΑΣ",
+        "OTA": "ΙΗΤΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{65276363-B8C1-45C6-BF08-E6A5051D7C46}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2814464.39,
+        "y": 4400517.73
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 93,
+        "ID": 168196,
+        "OPSCODE": "SPAELB5IS01",
+        "NAME": "Οικισμός Γαστούρι, Κέρκυρα",
+        "REGION_UNIT": "ΚΕΡΚΥΡΑΣ",
+        "OTA": "ΚΕΡΚΥΡΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Ηπείρου, Βορείου Ιονίου και Δυτικής Μακεδονίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{9AFC777B-9828-4512-A806-0E8357990D81}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2215113.46,
+        "y": 4802493.45
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 94,
+        "ID": 168226,
+        "OPSCODE": "SPATMM8KK01",
+        "NAME": "Νότιο τμήμα νεκροταφείου, Σκιάθος",
+        "REGION_UNIT": "ΣΠΟΡΑΔΩΝ",
+        "OTA": "ΣΚΙΑΘΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{91ADE967-F248-463F-AAFB-B887AB0E9B52}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2614149.04,
+        "y": 4744922.5
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 95,
+        "ID": 168233,
+        "OPSCODE": "SPABUV6XS01",
+        "NAME": "Οικισμός Καστράκι Καλαμπάκας, Τρίκαλα",
+        "REGION_UNIT": "ΤΡΙΚΑΛΩΝ",
+        "OTA": "ΤΡΙΚΚΑΙΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{70FC2F4B-E9E8-48F0-AAD6-379E35596A4B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2406795.27,
+        "y": 4824835.61
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 96,
+        "ID": 168238,
+        "OPSCODE": "SPAXWU27D01",
+        "NAME": "Οικισμός Άσπρο Γαβαλοχωρίου, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΑΠΟΚΟΡΩΝΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BD3383E9-36CD-43AF-AE04-7A9D9C90FB16}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2694209.12,
+        "y": 4223710.46
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 97,
+        "ID": 168271,
+        "OPSCODE": "SPAW6IE2G01",
+        "NAME": "Οικισμός Πέρδικα, Αίγινα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΑΙΓΙΝΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων,ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FBAB90B9-C2AB-4320-BF7A-A93FB51B94A0}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2610695.94,
+        "y": 4535975.54
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 98,
+        "ID": 168346,
+        "OPSCODE": "SPAGTGAE001",
+        "NAME": "Πέτρα, Αλίαρτος, Βοιωτία",
+        "REGION_UNIT": "ΒΟΙΩΤΙΑΣ",
+        "OTA": "ΑΛΙΑΡΤΟΥ",
+        "FOREAS": "ΕΦΑ Βοιωτίας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3C32A2B7-454A-4D92-8B70-B86E0ED3BEBB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2567709.21,
+        "y": 4632889.12
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 99,
+        "ID": 168348,
+        "OPSCODE": "SPAEQNEP601",
+        "NAME": "Α Νεκροταφείο Ζακύνθου",
+        "REGION_UNIT": "ΖΑΚΥΝΘΟΥ",
+        "OTA": "ΖΑΚΥΝΘΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{33DC2A43-3F5C-4071-8C0F-06C66DB4DBA3}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2325223.55,
+        "y": 4547622.22
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 100,
+        "ID": 168368,
+        "OPSCODE": "SPA75PYGM01",
+        "NAME": "Οικισμός Άνω Βόλος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{46CB3F48-BDAC-4D7D-9BD8-1611B35D9C60}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2558256.28,
+        "y": 4776295.58
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 101,
+        "ID": 168369,
+        "OPSCODE": "SPASLAUZN01",
+        "NAME": "Οικισμός Άγιος Ονούφριος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4800D861-55B2-415C-A953-F811EE29D45B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2557350.27,
+        "y": 4776929.13
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 102,
+        "ID": 168370,
+        "OPSCODE": "SPACXDRRM01",
+        "NAME": "Οικισμός Ανακασιά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{1588FCF0-61F3-40E3-8EF8-084390B1B799}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2557478.29,
+        "y": 4776521.54
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 103,
+        "ID": 168371,
+        "OPSCODE": "SPANRPTK001",
+        "NAME": "Οικισμός Αγριά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7F8B511B-CE84-4E81-9B97-ACF13ED57648}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2561819.75,
+        "y": 4770782.46
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 104,
+        "ID": 168372,
+        "OPSCODE": "SPAXJSDFU01",
+        "NAME": "Οικισμός Δρακεία, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{E22DAC2C-CEC3-4582-9DCB-1C858DBE1FE7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2565568.99,
+        "y": 4775667.52
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 105,
+        "ID": 168374,
+        "OPSCODE": "SPAQOGR3I01",
+        "NAME": "Οικισμός Χάνια, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{37473711-D365-4FAD-AE01-E7E624976F43}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2566841.37,
+        "y": 4778703.71
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 106,
+        "ID": 168375,
+        "OPSCODE": "SPA3CGSXA01",
+        "NAME": "Οικισμός Πορταριά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{AB6EA896-6188-4502-8F26-68935A082A01}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2560438.28,
+        "y": 4777552.79
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 107,
+        "ID": 168377,
+        "OPSCODE": "SPA02ENIN01",
+        "NAME": "Οικισμός Άλλη Μεριά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{95DC0D94-B7C5-4D8D-9FE7-29A5C51B5F5B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2558405.58,
+        "y": 4774954.7
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 108,
+        "ID": 168379,
+        "OPSCODE": "SPA7JPCFG01",
+        "NAME": "Οικισμός Κατωχώρι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3769A4AC-D1B3-42E5-8291-9E3F1A24D63E}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2560133.26,
+        "y": 4776739.01
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 109,
+        "ID": 168380,
+        "OPSCODE": "SPAMOH3MT01",
+        "NAME": "Οικισμός Σταγιάτες, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4CB2669F-2D44-4A10-BC39-517BD29A1E58}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2558573.68,
+        "y": 4777587.36
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 110,
+        "ID": 168381,
+        "OPSCODE": "SPASYQKE501",
+        "NAME": "Οικισμός Άνω Λεχώνια, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7846F8FF-CD5C-439F-8556-F1C957D31C6E}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2566386.08,
+        "y": 4768793.41
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 111,
+        "ID": 168382,
+        "OPSCODE": "SPAKSKFID01",
+        "NAME": "Οικισμός Κερασιά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΡΗΓΑ ΦΕΡΡΑΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{28C5A58C-77E4-4A61-99E8-B646183DAF0D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2551851.09,
+        "y": 4788410.38
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 112,
+        "ID": 168383,
+        "OPSCODE": "SPA694NDK01",
+        "NAME": "Οικισμός Άγιος Βλάσιος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{501FD028-B0A2-4FBE-9EA3-D8525C2AA729}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2567907.81,
+        "y": 4770386.64
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 113,
+        "ID": 168384,
+        "OPSCODE": "SPANK65B001",
+        "NAME": "Οικισμός Κάτω Λεχώνια, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{8009B2AC-49C4-442D-8682-BF3AE04BD6AF}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2563630.92,
+        "y": 4769177.66
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 114,
+        "ID": 168385,
+        "OPSCODE": "SPAXSFITG01",
+        "NAME": "Οικισμός Παλαιόκαστρο, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7BC03C48-E706-47BA-9FE4-0D355489A057}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2567075.14,
+        "y": 4770543.53
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 115,
+        "ID": 168387,
+        "OPSCODE": "SPA0USSS101",
+        "NAME": "Οικισμός Άγιος Λαυρέντιος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{215B3A38-28C3-4936-87F7-F02BEA31300D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2567006.13,
+        "y": 4773539.29
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 116,
+        "ID": 168388,
+        "OPSCODE": "SPAVQ1Z1G01",
+        "NAME": "Οικισμός Σερβανάτες, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΒΟΛΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{ACE5EC76-4C83-49D8-BE60-89AE7805299F}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2565898.5,
+        "y": 4770897.61
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 117,
+        "ID": 168389,
+        "OPSCODE": "SPALF8UAR01",
+        "NAME": "Οικισμός Ζαγορά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7FA5AA2C-14C2-45F3-8A5E-9EE3633228A8}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2571734.98,
+        "y": 4785329.46
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 118,
+        "ID": 168391,
+        "OPSCODE": "SPAR8NRFJ01",
+        "NAME": "Οικισμός Χορευτό, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{726E97F7-E5F3-4E74-ACA0-AFC03612CEED}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2573571.75,
+        "y": 4786873.41
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 119,
+        "ID": 168392,
+        "OPSCODE": "SPATOPYPC01",
+        "NAME": "Οικισμός Μακρυρράχη, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{197CD88B-E768-408F-A8EE-9381F4C21DBA}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2574180.67,
+        "y": 4782882.12
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 120,
+        "ID": 168393,
+        "OPSCODE": "SPADD3YAF01",
+        "NAME": "Οικισμός Πουρί, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{7876FB64-837F-4FA0-9DE0-8DE418566E6B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2570872.99,
+        "y": 4790502.83
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 121,
+        "ID": 168394,
+        "OPSCODE": "SPA42C1XV01",
+        "NAME": "Οικισμός Άγιος Δημήτριος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{BBD3BF00-4636-48F8-97B7-89E1BA7B43FA}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2576892.41,
+        "y": 4781292.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 122,
+        "ID": 168395,
+        "OPSCODE": "SPAQK861201",
+        "NAME": "Οικισμός Άγιος Ιωάννης Κισσού, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3E54994E-C957-4A87-9EA1-67C97B63FA57}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2578497.64,
+        "y": 4781292.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 123,
+        "ID": 168396,
+        "OPSCODE": "SPAKBIAG401",
+        "NAME": "Οικισμός Ανήλιο, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{2CED63B2-019D-4820-9170-73B5DC3771C8}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575172.52,
+        "y": 4781405.07
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 124,
+        "ID": 168397,
+        "OPSCODE": "SPAY4TE4V01",
+        "NAME": "Οικισμός Κισσός, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4FB25952-9A50-4768-BB57-0FFAC6806F3D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575368.45,
+        "y": 4779255.45
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 125,
+        "ID": 168398,
+        "OPSCODE": "SPAWP067701",
+        "NAME": "Οικισμός Ξορύχτι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΖΑΓΟΡΑΣ-ΜΟΥΡΕΣΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3E56D323-A54F-4E90-9C53-572902B5A634}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2581281.74,
+        "y": 4774038.91
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 126,
+        "ID": 168401,
+        "OPSCODE": "SPACEG3JK01",
+        "NAME": "Οικισμός Νεοχώρι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{60DCCCA9-12FC-447C-81E5-FB17231647EF}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2584898.51,
+        "y": 4765416.38
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 127,
+        "ID": 168403,
+        "OPSCODE": "SPAT2Q5W701",
+        "NAME": "Οικισμός Άφυσσος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{63DDC420-AB38-4C8D-A902-C58F34285BA0}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2578773.71,
+        "y": 4761179.07
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 128,
+        "ID": 168404,
+        "OPSCODE": "SPA0TCHLB01",
+        "NAME": "Οικισμός Ζερβόχια, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{3F05C7FA-F5FC-464E-975C-2901BAA62458}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2578962.95,
+        "y": 4763874.29
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 129,
+        "ID": 168407,
+        "OPSCODE": "SPA32KIBK01",
+        "NAME": "Οικισμός Αφέτες, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{9351F4E9-3034-40EA-AD72-8FB3F8A98E01}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2580554.82,
+        "y": 4762405.78
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 130,
+        "ID": 168408,
+        "OPSCODE": "SPA3H7N7P01",
+        "NAME": "Οικισμός Καλαμάκι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{95EA43E2-E32E-42DB-88DB-7AFBDFEF906B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2584004.61,
+        "y": 4770373.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 131,
+        "ID": 168409,
+        "OPSCODE": "SPASJOKWO01",
+        "NAME": "Οικισμός Λαμπινού, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B7F140D5-5F4A-434E-80B6-ACF2B0AEEA5C}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2583365.64,
+        "y": 4772387.52
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 132,
+        "ID": 168410,
+        "OPSCODE": "SPA4SMGNL01",
+        "NAME": "Οικισμός Συκή, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{326179DF-E779-4DEA-847C-7B9C4B95B936}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2589280.04,
+        "y": 4762540.97
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 133,
+        "ID": 168411,
+        "OPSCODE": "SPAZBOSC901",
+        "NAME": "Οικισμός Μηλιές, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B854294A-EFB8-4725-AC55-1174B7B17BC1}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2577131.75,
+        "y": 4768790.53
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 134,
+        "ID": 168412,
+        "OPSCODE": "SPAF2C52M01",
+        "NAME": "Οικισμός Κορόπη, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{DDE9C943-D942-4210-AF3C-46B78BF82EB2}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575702.41,
+        "y": 4764051.21
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 135,
+        "ID": 168413,
+        "OPSCODE": "SPA9EFXAA01",
+        "NAME": "Οικισμός Άγιος Γεώργιος Νηλείας, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{C1F90FE2-111A-4FA5-8064-F44645F520AB}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2569816.94,
+        "y": 4771184.06
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 136,
+        "ID": 168414,
+        "OPSCODE": "SPAQX7X9H01",
+        "NAME": "Οικισμός Άγία Τριάδα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{86EFFF7B-9274-4F3E-BDD9-CE4E6C27C900}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2572085.64,
+        "y": 4767879.62
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 137,
+        "ID": 168415,
+        "OPSCODE": "SPAN4WBRF01",
+        "NAME": "Οικισμός Άνω Γατζέα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{22E008ED-FB3D-4B48-9971-5232C91E8781}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2571763.92,
+        "y": 4767945.81
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 138,
+        "ID": 168416,
+        "OPSCODE": "SPAOKSRKK01",
+        "NAME": "Οικισμός Κάτω Γατζέα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{C791B178-3391-4B63-855F-01E0002701E5}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2571737.21,
+        "y": 4766416.28
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 139,
+        "ID": 168418,
+        "OPSCODE": "SPAQHFCHM01",
+        "NAME": "Οικισμός Αργυραίικα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{CAC7185C-2CD8-4C22-9FBB-3B3B35A33F62}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2575143.58,
+        "y": 4766866.62
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 140,
+        "ID": 168419,
+        "OPSCODE": "SPA2DV39J01",
+        "NAME": "Οικισμός Καλά Νερά, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D496BCB3-4BBE-4159-82B8-36991EFAF42E}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2573782.14,
+        "y": 4765718.5
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 141,
+        "ID": 168420,
+        "OPSCODE": "SPA65ZGSM01",
+        "NAME": "Οικισμός Πινακάτες, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{B0FB047B-91FC-4F28-B851-D3F4B2D2E11D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2573480.47,
+        "y": 4769905.91
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 142,
+        "ID": 168422,
+        "OPSCODE": "SPA3L8NZW01",
+        "NAME": "Οικισμός Μετόχι, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{DFB7CEDF-479A-4F7D-B989-D00E7D998370}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2584994.24,
+        "y": 4751511.55
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 143,
+        "ID": 168423,
+        "OPSCODE": "SPA7OD9OL01",
+        "NAME": "Οικισμός Αργαλαστή, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{D549A0E3-F0E5-4583-9CBE-80B64E599FF2}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2584683.66,
+        "y": 4753918.05
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 144,
+        "ID": 168424,
+        "OPSCODE": "SPAKD5C5H01",
+        "NAME": "Οικισμός Κάλαμος, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{99CEB0A5-C75C-4076-B75A-C09ACE23AC3B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2581081.36,
+        "y": 4753798.95
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 145,
+        "ID": 168425,
+        "OPSCODE": "SPAFTB0WM01",
+        "NAME": "Οικισμός Καλλιθέα, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{EB4581C8-8B19-4416-8C70-2DEA31C2EDB5}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2588160.17,
+        "y": 4755984.82
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 146,
+        "ID": 168426,
+        "OPSCODE": "SPAFRUZW101",
+        "NAME": "Οικισμός Λεφόκαστρο, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{31C51E52-B744-4AB1-89F9-C39BB799F8F7}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2580355.56,
+        "y": 4757820.4
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 147,
+        "ID": 168430,
+        "OPSCODE": "SPAUNB3VJ01",
+        "NAME": "Οικισμός Χόρτο, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{CC32269E-D18F-4491-9129-078EF29E070B}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2584438.76,
+        "y": 4749065.23
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 148,
+        "ID": 168431,
+        "OPSCODE": "SPABWBEUO01",
+        "NAME": "Οικισμός Ξινόβρυση, όρος Πηλίο, Μαγνησία",
+        "REGION_UNIT": "ΜΑΓΝΗΣΙΑΣ",
+        "OTA": "ΝΟΤΙΟΥ ΠΗΛΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Θεσσαλίας και Κεντρικής Στερεάς Ελλάδας",
+        "OBJECTID_1": null,
+        "GLOBALID": "{561626A0-088E-40D9-9BE4-50BAD66FD577}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2589307.87,
+        "y": 4757521.39
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 149,
+        "ID": 169487,
+        "OPSCODE": "SPAFRIWBF01",
+        "NAME": "Ηρώο Πεσόντων Εξόδου, Μεσολόγγι, Αιτωλοακαρνανία",
+        "REGION_UNIT": "ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+        "OTA": "ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Δυτικής Ελλάδας, Πελοποννήσου και Νοτίου Ιονίου",
+        "OBJECTID_1": null,
+        "GLOBALID": "{6FD7EC54-7764-40F6-B291-71BEF8C29CB4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2385780.3,
+        "y": 4632464.17
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 150,
+        "ID": 174043,
+        "OPSCODE": "SPAYGCS6J01",
+        "NAME": "Οικισμός Σίβας Πυργιωτίσσης, Ηράκλειο",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΦΑΙΣΤΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{4FE92A95-7B81-42D7-9A54-EA05B5B28EE1}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2761598.27,
+        "y": 4166327.71
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 151,
+        "ID": 174044,
+        "OPSCODE": "SPA2BHWZD01",
+        "NAME": "Οικισμός Σμάρι, Ηράκλειο",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΜΙΝΩΑ ΠΕΔΙΑΔΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{70BED744-2A8D-4675-B631-32352CDD8892}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2817109.82,
+        "y": 4197781.73
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 152,
+        "ID": 174061,
+        "OPSCODE": "SPAO1IP7801",
+        "NAME": "Οικισμός Αργυρούπολη, Ρέθυμνο",
+        "REGION_UNIT": "ΡΕΘΥΜΝΟΥ",
+        "OTA": "ΡΕΘΥΜΝΗΣ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{F793E36E-3EC9-4038-B636-6ECA61628CDE}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2709000.82,
+        "y": 4203076.53
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 153,
+        "ID": 174109,
+        "OPSCODE": "SPAYXQA8A01",
+        "NAME": "Καστέλλι Κισσάμου, Χανιά",
+        "REGION_UNIT": "ΧΑΝΙΩΝ",
+        "OTA": "ΚΙΣΣΑΜΟΥ",
+        "FOREAS": "ΕΦΑ Χανίων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{776D7F34-7A52-41DC-9B87-AD5E0AAA3A69}",
+        "PREHISTORY_CLASSIC_ROMAN": 1,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2633096.8,
+        "y": 4231296.84
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 154,
+        "ID": 174164,
+        "OPSCODE": "SPAXQRZSP01",
+        "NAME": "Διαδρομή εναερίου μεταφοράς σμύριδας, Απέραθος, Νάξος",
+        "REGION_UNIT": "ΝΑΞΟΥ",
+        "OTA": "ΝΑΞΟΥ & ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FEC9AB7A-729F-410E-97E1-7575420632C8}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2845447.32,
+        "y": 4454960.19
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 155,
+        "ID": 174168,
+        "OPSCODE": "SPA8BEGTE01",
+        "NAME": "Οικισμός Αγ. Γιάννη Καμηλαρίου, Ηράκλειο",
+        "REGION_UNIT": "ΗΡΑΚΛΕΙΟΥ",
+        "OTA": "ΦΑΙΣΤΟΥ",
+        "FOREAS": "ΥΝΜΤΕ Κρήτης",
+        "OBJECTID_1": null,
+        "GLOBALID": "{58F171D7-C66B-4975-B024-BA620547D0DC}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2762079.11,
+        "y": 4170046.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 156,
+        "ID": 174324,
+        "OPSCODE": "SPAJTQRZK01",
+        "NAME": "Οικισμός Βλυχός, Ύδρα",
+        "REGION_UNIT": "ΝΗΣΩΝ",
+        "OTA": "ΥΔΡΑΣ",
+        "FOREAS": "ΕΦΑ Πειραιώς και Νήσων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{C81576ED-A444-484C-9065-A1E349C06980}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 1,
+        "NEW_AGE": 0
+      },
+      "geometry": {
+        "x": 2610079.94,
+        "y": 4487079.68
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 157,
+        "ID": 174525,
+        "OPSCODE": "SPAXS2YMD01",
+        "NAME": "Οικισμός Φηρά, Θήρα",
+        "REGION_UNIT": "ΘΗΡΑΣ",
+        "OTA": "ΘΗΡΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{29488C7A-2145-49F1-8BD8-6BF9C9EA5C3D}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2831107.35,
+        "y": 4358672.12
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 158,
+        "ID": 174526,
+        "OPSCODE": "SPAWG39BQ01",
+        "NAME": "Οικισμός Οία, Θήρα",
+        "REGION_UNIT": "ΘΗΡΑΣ",
+        "OTA": "ΘΗΡΑΣ",
+        "FOREAS": "ΥΝΜΤΕ Αττικής, Ανατολικής Στερεάς και Κυκλάδων",
+        "OBJECTID_1": null,
+        "GLOBALID": "{FF1676AE-28A2-4D5C-971D-5212F4BD34F4}",
+        "PREHISTORY_CLASSIC_ROMAN": 0,
+        "BYZANTINE_METABYZANTINE": 0,
+        "NEW_AGE": 1
+      },
+      "geometry": {
+        "x": 2824638.87,
+        "y": 4364357.13
+      }
+    }
+  ]
+}
